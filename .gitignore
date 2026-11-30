@@ -1,0 +1,13 @@
+# 僅允許公開網站檔案，其餘文件一律不追蹤。
+*
+!.gitignore
+!index.html
+!style.css
+!data.js
+!state.js
+!app.js
+!README.md
+
+!sw.js
+!manifest.webmanifest
+!icon.svg
