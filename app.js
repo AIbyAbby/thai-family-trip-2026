@@ -29,7 +29,7 @@ document.addEventListener('change',e=>{if(!e.target.matches('[data-check]'))retu
 document.addEventListener('click',async e=>{if(e.target.closest('.skip')){e.preventDefault();$('#main').focus();$('#main').scrollIntoView();return}const b=e.target.closest('[data-copy]');if(b){try{await navigator.clipboard.writeText(b.dataset.copy);toast('已複製地點名稱')}catch{toast('此瀏覽器無法複製，請長按地點名稱選取。')}}if(e.target.closest('#download'))download()});
 window.addEventListener('hashchange',render);function online(){const c=$('#connection');c.textContent=navigator.onLine?'':'目前離線';}window.addEventListener('online',online);window.addEventListener('offline',online);
 const date=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Bangkok',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());const today=T.days.find(d=>d.date===date);if(today)lastDay=today.id;if(!location.hash)history.replaceState(null,'','#'+(today?today.id:'overview'));render();online();
-if('serviceWorker'in navigator&&/^https?:$/.test(location.protocol)){navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(async()=>{const c=await caches.open('thai-travel-v2-20261130-7');offlineReady=!!(await c.match(new URL('./data.js',location.href).href));offlineLabel()}).catch(()=>offlineLabel())}
+if('serviceWorker'in navigator&&/^https?:$/.test(location.protocol)){navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(async()=>{const c=await caches.open('thai-travel-v2-20261130-8');offlineReady=!!(await c.match(new URL('./data.js',location.href).href));offlineLabel()}).catch(()=>offlineLabel())}
 
 
 

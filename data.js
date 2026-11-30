@@ -194,7 +194,7 @@ window.TRAVEL={
         "05:45～05:50 到站候車。"
       ],
       "fallback": "若抵達較晚，順延美食街，先取消四面佛及按摩備案。",
-      "backup": "四面佛備案：晚餐後有時間與體力再去。National Stadium → Siam → 轉往 Kheha，1 站到 Chit Lom → 步行四面佛，參拜約 20～30 分鐘。再由 Chit Lom 往 Kheha，3 站到 Asok；當晚按摩可取消或縮短。"
+      "backup": ""
     },
     {
       "id": "d2",
