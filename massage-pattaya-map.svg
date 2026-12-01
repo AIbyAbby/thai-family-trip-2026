@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" role="img" aria-label="12/7與12/8 芭達雅 Grande Centre Point Pattaya 周遭按摩店步行距離地圖">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif; }
+    </style>
+    <marker id="arr-m3" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7" />
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="420" rx="14" fill="#ffffff" stroke="#dae4e8" stroke-width="1.5" />
+  <text x="18" y="27" font-size="14" font-weight="800" fill="#233d48">12/7・12/8 芭達雅飯店周遭按摩步行地圖（Terminal 21 出發）</text>
+  <rect x="442" y="15" width="10" height="10" rx="2" fill="#059669" />
+  <text x="457" y="24" font-size="10.5" font-weight="700" fill="#334155">飯店</text>
+  <circle cx="496" cy="20" r="5.5" fill="#e11d48" />
+  <text x="506" y="24" font-size="10.5" font-weight="700" fill="#334155">推薦按摩店</text>
+
+  <g transform="translate(648, 22)">
+    <circle cx="0" cy="0" r="14" fill="#f4f7f8" stroke="#cbd8de" stroke-width="1" />
+    <path d="M0,-9 L3.2,1.5 L0,-1 L-3.2,1.5 Z" fill="#155f72" />
+    <text x="0" y="10" text-anchor="middle" font-size="9" font-weight="800" fill="#233d48">北</text>
+  </g>
+
+  <!-- 地圖底框 -->
+  <rect x="16" y="42" width="648" height="360" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2" />
+
+  <!-- 西側海灣 -->
+  <rect x="24" y="54" width="76" height="336" rx="10" fill="#e0f2fe" stroke="#bae6fd" stroke-width="1.2" />
+  <text x="62" y="210" text-anchor="middle" font-size="11" font-weight="800" fill="#0369a1">芭達雅</text>
+  <text x="62" y="228" text-anchor="middle" font-size="11" font-weight="800" fill="#0369a1">海灣</text>
+  <text x="62" y="248" text-anchor="middle" font-size="9" fill="#0284c7">(西側)</text>
+
+  <!-- 海豚圓環＋北芭達雅路（東西向） -->
+  <rect x="148" y="202" width="508" height="26" fill="#dbeafe" stroke="#93c5fd" stroke-width="1" />
+  <text x="440" y="219" text-anchor="middle" font-size="9.5" font-weight="800" fill="#0369a1">North Pattaya Rd 北芭達雅路（往東）</text>
+  <!-- 海豚圓環 -->
+  <circle cx="152" cy="215" r="24" fill="#155f72" stroke="#ffffff" stroke-width="2" />
+  <text x="152" y="212" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">海豚</text>
+  <text x="152" y="224" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">圓環</text>
+
+  <!-- Soi Naklua（往北） -->
+  <rect x="142" y="54" width="20" height="138" fill="#e2e8f0" />
+  <text x="152" y="72" text-anchor="middle" font-size="8.2" font-weight="700" fill="#64748b">往北 Naklua</text>
+
+  <!-- 中央偏西：Grande Centre Point Pattaya 飯店 -->
+  <rect x="192" y="138" width="184" height="60" rx="11" fill="#059669" stroke="#ffffff" stroke-width="2" />
+  <text x="284" y="159" text-anchor="middle" font-size="11" font-weight="900" fill="#ffffff">🏨 Grande Centre Point</text>
+  <text x="284" y="175" text-anchor="middle" font-size="9.2" fill="#d1fae5">Terminal 21 北芭達雅正上方</text>
+  <text x="284" y="190" text-anchor="middle" font-size="8.6" font-weight="700" fill="#fef08a">★ 12/7・12/8 住宿起點</text>
+
+  <!-- ① Let's Relax Spa（Terminal 21 館內直通） -->
+  <rect x="192" y="54" width="212" height="70" rx="10" fill="#fff7ed" stroke="#d97706" stroke-width="2" />
+  <circle cx="208" cy="70" r="10" fill="#e11d48" />
+  <text x="208" y="74" text-anchor="middle" font-size="11" font-weight="900" fill="#ffffff">1</text>
+  <text x="312" y="74" text-anchor="middle" font-size="10.5" font-weight="800" fill="#b45309">Let's Relax (T21分店)</text>
+  <text x="302" y="92" text-anchor="middle" font-size="9.5" font-weight="800" fill="#c2410c">✅ 12/8 20:00 已預約！</text>
+  <text x="302" y="106" text-anchor="middle" font-size="8.8" fill="#334155">館內直通 1 分（50m）· 19:45 報到</text>
+  <text x="302" y="119" text-anchor="middle" font-size="8.5" fill="#92400e">附熱茶與芒果糯米飯 · 零日曬</text>
+  <path d="M 284 138 L 284 128" fill="none" stroke="#d97706" stroke-width="2.5" marker-end="url(#arr-m3)" />
+
+  <!-- ② Let's Relax Onsen & Spa（Space 館） -->
+  <rect x="424" y="54" width="224" height="72" rx="10" fill="#ffffff" stroke="#155f72" stroke-width="1.6" />
+  <circle cx="440" cy="70" r="10" fill="#e11d48" />
+  <text x="440" y="74" text-anchor="middle" font-size="11" font-weight="900" fill="#ffffff">2</text>
+  <text x="546" y="74" text-anchor="middle" font-size="10.2" font-weight="800" fill="#155f72">Let's Relax Onsen (Space)</text>
+  <text x="536" y="92" text-anchor="middle" font-size="9.2" font-weight="700" fill="#0369a1">🚶 相鄰步行 3 分（約 220m）</text>
+  <text x="536" y="107" text-anchor="middle" font-size="9" fill="#334155">日式溫泉泡湯＋高質感 Spa</text>
+  <text x="536" y="120" text-anchor="middle" font-size="8.5" fill="#64748b">位於姊妹館 Space 飯店內</text>
+  <path d="M 376 156 L 412 156 L 412 90 L 420 90" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#arr-m3)" />
+
+  <!-- ③ Makkha Health & Spa（Terminal 21 正對面 Again Pattaya） -->
+  <rect x="192" y="256" width="212" height="76" rx="10" fill="#ffffff" stroke="#155f72" stroke-width="1.6" />
+  <circle cx="208" cy="272" r="10" fill="#e11d48" />
+  <text x="208" y="276" text-anchor="middle" font-size="11" font-weight="900" fill="#ffffff">3</text>
+  <text x="312" y="276" text-anchor="middle" font-size="10.2" font-weight="800" fill="#155f72">Makkha Spa (Again館)</text>
+  <text x="298" y="294" text-anchor="middle" font-size="9.2" font-weight="700" fill="#0369a1">🚶 T21 正對面步行 2～3 分（150m）</text>
+  <text x="298" y="310" text-anchor="middle" font-size="9" fill="#334155">泰式 1 小時約 600～1,000 銖</text>
+  <text x="298" y="324" text-anchor="middle" font-size="8.5" fill="#64748b">洞穴風精品 Spa · 附芒果糯米飯</text>
+  <path d="M 284 198 L 284 251" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#arr-m3)" />
+
+  <!-- ④ Health Land North Pattaya（往東） -->
+  <rect x="424" y="256" width="224" height="76" rx="10" fill="#ffffff" stroke="#155f72" stroke-width="1.6" />
+  <circle cx="440" cy="272" r="10" fill="#e11d48" />
+  <text x="440" y="276" text-anchor="middle" font-size="11" font-weight="900" fill="#ffffff">4</text>
+  <text x="546" y="276" text-anchor="middle" font-size="10.5" font-weight="800" fill="#155f72">Health Land 北芭達雅館</text>
+  <text x="536" y="294" text-anchor="middle" font-size="9.2" font-weight="700" fill="#0369a1">🚕 建議雙條車/叫車 5 分（1.8km）</text>
+  <text x="536" y="310" text-anchor="middle" font-size="9" fill="#334155">泰式 2 小時約 650 銖（超值大館）</text>
+  <text x="536" y="324" text-anchor="middle" font-size="8.5" fill="#64748b">純步行較遠約 22 分 · 建議搭車省力</text>
+  <path d="M 376 184 L 536 184 L 536 251" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#arr-m3)" />
+
+  <!-- 底部平價街邊按摩提示條 -->
+  <rect x="114" y="346" width="534" height="42" rx="9" fill="#f0f7f9" stroke="#9ecbd9" stroke-width="1.2" />
+  <text x="128" y="365" font-size="9.5" font-weight="800" fill="#155f72">💡 平價街邊按摩（約 250～350 銖/時）：</text>
+  <text x="128" y="380" font-size="9" fill="#334155">由海豚圓環往北走 Soi Naklua 或沿北芭達雅路支巷（步行 5～8 分）有多家明碼平價小店，挑選明亮、價目表清楚者即可。</text>
+</svg>

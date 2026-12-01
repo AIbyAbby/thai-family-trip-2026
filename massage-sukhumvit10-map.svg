@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" role="img" aria-label="12/5與12/6 Centre Point Sukhumvit 10 周遭按摩店步行距離地圖">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif; }
+    </style>
+    <marker id="arr-m2" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7" />
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="420" rx="14" fill="#ffffff" stroke="#dae4e8" stroke-width="1.5" />
+  <text x="18" y="27" font-size="14" font-weight="800" fill="#233d48">12/5・12/6 旅館周遭按摩步行地圖（Sukhumvit 10 巷出發）</text>
+  <rect x="442" y="15" width="10" height="10" rx="2" fill="#059669" />
+  <text x="457" y="24" font-size="10.5" font-weight="700" fill="#334155">飯店</text>
+  <circle cx="496" cy="20" r="5.5" fill="#e11d48" />
+  <text x="506" y="24" font-size="10.5" font-weight="700" fill="#334155">推薦按摩店</text>
+
+  <g transform="translate(648, 22)">
+    <circle cx="0" cy="0" r="14" fill="#f4f7f8" stroke="#cbd8de" stroke-width="1" />
+    <path d="M0,-9 L3.2,1.5 L0,-1 L-3.2,1.5 Z" fill="#155f72" />
+    <text x="0" y="10" text-anchor="middle" font-size="9" font-weight="800" fill="#233d48">北</text>
+  </g>
+
+  <!-- 地圖底框 -->
+  <rect x="16" y="42" width="648" height="360" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2" />
+
+  <!-- 主幹道：Sukhumvit Rd（東西向）＋ BTS 淺綠線 -->
+  <rect x="18" y="180" width="644" height="34" fill="#dbeafe" stroke="#93c5fd" stroke-width="1" />
+  <line x1="28" y1="197" x2="652" y2="197" stroke="#0284c7" stroke-width="2.2" stroke-dasharray="6 4" />
+  <rect x="34" y="185" width="90" height="24" rx="12" fill="#0369a1" />
+  <text x="79" y="201" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff">BTS Nana (西)</text>
+  <rect x="488" y="185" width="118" height="24" rx="12" fill="#155f72" />
+  <text x="547" y="201" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff">BTS Asok / T21 (東)</text>
+  <rect x="218" y="187" width="144" height="18" rx="9" fill="#eff6ff" />
+  <text x="290" y="199" text-anchor="middle" font-size="9" font-weight="800" fill="#0369a1">Sukhumvit Rd 素坤逸大道</text>
+
+  <!-- 素坤逸 10 巷（往南） -->
+  <rect x="278" y="214" width="24" height="176" fill="#e2e8f0" />
+  <rect x="270" y="271" width="40" height="15" rx="4" fill="#f1f5f9" />
+  <text x="290" y="282" text-anchor="middle" font-size="8.5" font-weight="700" fill="#475569">10 巷</text>
+
+  <!-- Asok Montri Rd / Soi 21（往北） -->
+  <rect x="548" y="44" width="24" height="136" fill="#e2e8f0" />
+
+  <!-- 下方中央：Centre Point Sukhumvit 10 飯店 -->
+  <rect x="196" y="314" width="192" height="72" rx="11" fill="#059669" stroke="#ffffff" stroke-width="2" />
+  <text x="292" y="336" text-anchor="middle" font-size="11.5" font-weight="900" fill="#ffffff">🏨 Centre Point Sukhumvit 10</text>
+  <text x="292" y="353" text-anchor="middle" font-size="9.2" fill="#d1fae5">12/5・12/6 住宿起點</text>
+  <text x="292" y="370" text-anchor="middle" font-size="9" font-weight="700" fill="#fef08a">🛺 搭免費嘟嘟車 2 分到 10 巷口</text>
+
+  <!-- 10 巷口出發點圓標 -->
+  <rect x="242" y="220" width="96" height="22" rx="11" fill="#0f766e" />
+  <text x="290" y="235" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">📍 10 巷口出發</text>
+  <path d="M 290 314 L 290 246" fill="none" stroke="#059669" stroke-width="2.4" marker-end="url(#arr-m2)" />
+
+  <!-- ① Health Land Asok（東北側 Soi 21） -->
+  <rect x="422" y="58" width="228" height="82" rx="10" fill="#fff7ed" stroke="#d97706" stroke-width="1.8" />
+  <circle cx="438" cy="74" r="10" fill="#e11d48" />
+  <text x="438" y="78" text-anchor="middle" font-size="11" font-weight="900" fill="#ffffff">1</text>
+  <text x="544" y="78" text-anchor="middle" font-size="11" font-weight="800" fill="#b45309">Health Land Asok</text>
+  <text x="536" y="96" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0369a1">🚶 巷口往東步行 10～12 分（850m）</text>
+  <text x="536" y="112" text-anchor="middle" font-size="9" fill="#334155">泰式 2 小時約 650～700 銖（超值！）</text>
+  <text x="536" y="128" text-anchor="middle" font-size="8.6" fill="#92400e">Soi 21 · 09:00～23:00 · 獨棟大館</text>
+  <path d="M 338 231 L 560 231 L 560 145" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#arr-m2)" />
+
+  <!-- ② Nature Thai Massage（西北 Soi 11） -->
+  <rect x="30" y="58" width="184" height="82" rx="10" fill="#ffffff" stroke="#155f72" stroke-width="1.6" />
+  <circle cx="46" cy="74" r="10" fill="#e11d48" />
+  <text x="46" y="78" text-anchor="middle" font-size="11" font-weight="900" fill="#ffffff">2</text>
+  <text x="128" y="78" text-anchor="middle" font-size="10.2" font-weight="800" fill="#155f72">Nature Thai (Soi 11)</text>
+  <text x="122" y="96" text-anchor="middle" font-size="9.2" font-weight="700" fill="#0369a1">🚶 步行 5～6 分（400m）</text>
+  <text x="122" y="112" text-anchor="middle" font-size="9" fill="#334155">泰式／腳底約 550～590 銖</text>
+  <text x="122" y="128" text-anchor="middle" font-size="8.5" fill="#64748b">171 Soi 11 · 開到 23:00</text>
+  <path d="M 278 220 L 278 164 L 122 164 L 122 145" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#arr-m2)" />
+
+  <!-- ③ Lek Massage BTS Asok -->
+  <rect x="224" y="58" width="188" height="82" rx="10" fill="#ffffff" stroke="#155f72" stroke-width="1.6" />
+  <circle cx="240" cy="74" r="10" fill="#e11d48" />
+  <text x="240" y="78" text-anchor="middle" font-size="11" font-weight="900" fill="#ffffff">3</text>
+  <text x="324" y="78" text-anchor="middle" font-size="10.2" font-weight="800" fill="#155f72">Lek Massage Asok</text>
+  <text x="318" y="96" text-anchor="middle" font-size="9.2" font-weight="700" fill="#0369a1">🚶 往東步行 6 分（450m）</text>
+  <text x="318" y="112" text-anchor="middle" font-size="9" fill="#334155">腳底／泰式約 500～550 銖</text>
+  <text x="318" y="128" text-anchor="middle" font-size="8.5" fill="#64748b">BTS Asok 旁 · 10:00～24:00</text>
+  <path d="M 300 220 L 300 145" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#arr-m2)" />
+
+  <!-- ④ Metamorphosis（西南側 Soi 6 往 Nana） -->
+  <rect x="28" y="248" width="184" height="82" rx="10" fill="#ffffff" stroke="#155f72" stroke-width="1.6" />
+  <circle cx="44" cy="264" r="10" fill="#e11d48" />
+  <text x="44" y="268" text-anchor="middle" font-size="11" font-weight="900" fill="#ffffff">4</text>
+  <text x="124" y="268" text-anchor="middle" font-size="10.2" font-weight="800" fill="#155f72">Metamorphosis</text>
+  <text x="120" y="286" text-anchor="middle" font-size="9.2" font-weight="700" fill="#0369a1">🚶 往西步行 7～8 分（550m）</text>
+  <text x="120" y="302" text-anchor="middle" font-size="9" fill="#334155">平價泰式約 300 銖/時</text>
+  <text x="120" y="318" text-anchor="middle" font-size="8.5" fill="#64748b">21 Soi 6 · 09:00～22:30</text>
+  <path d="M 242 231 L 120 231 L 120 244" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#arr-m2)" />
+
+  <!-- 右下角小提醒卡 -->
+  <rect x="416" y="274" width="234" height="112" rx="10" fill="#f0f7f9" stroke="#9ecbd9" stroke-width="1.2" />
+  <text x="430" y="295" font-size="10.5" font-weight="800" fill="#155f72">💡 12/5・12/6 按摩省力秘訣</text>
+  <text x="430" y="314" font-size="9" fill="#334155">• 進出 10 巷善用飯店免費嘟嘟車（省 5 分）</text>
+  <text x="430" y="331" font-size="9" fill="#334155">• 按 2 小時最推 ① Health Land（CP值高）</text>
+  <text x="430" y="348" font-size="9" fill="#334155">• 按 1 小時平價推 ④，質感推 ②③</text>
+  <text x="430" y="365" font-size="9" fill="#334155">• 按完走到 10 巷口叫嘟嘟車直接接回房！</text>
+</svg>

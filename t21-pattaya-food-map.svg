@@ -73,11 +73,11 @@
   <text x="366" y="288" font-size="11" fill="#64748b">・日系餐廳與服飾街</text>
 
   <!-- 1F 義大利區 -->
-  <rect x="96" y="312" width="564" height="40" rx="10" fill="#f8fafb" stroke="#cbd8de" stroke-width="1.2" />
+  <rect x="96" y="312" width="564" height="40" rx="10" fill="#f0f9ff" stroke="#38bdf8" stroke-width="1.5" />
   <rect x="108" y="321" width="96" height="22" rx="6" fill="#0284c7" />
   <text x="156" y="336" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">1F 義大利區</text>
-  <text x="218" y="336" font-size="11.5" font-weight="700" fill="#0369a1">🥤 ChaTraMue 手標泰奶</text>
-  <text x="372" y="336" font-size="11" fill="#64748b">・順手買杯半糖泰奶／義式造景拍照</text>
+  <text x="218" y="336" font-size="11.5" font-weight="800" fill="#0369a1">💆 Let's Relax 按摩（飯店連通道旁）</text>
+  <text x="454" y="336" font-size="11" font-weight="700" fill="#475569">・🥤 手標泰奶</text>
 
   <!-- G / M 樓 巴黎＆倫敦區 -->
   <rect x="96" y="360" width="564" height="42" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="1.4" />
