@@ -672,6 +672,26 @@ h3 { font-size: 19px; line-height: 1.5; margin-bottom: 8px; }
 }
 
 /* 交通雙方案對照表與條列步驟 */
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 4px 0 12px;
+  border-radius: 10px;
+}
+.table-scroll .route-compare {
+  margin: 0;
+  min-width: 300px;
+}
+.food-links a.backup-spot {
+  background: #f8fafc;
+  border-style: dashed;
+  border-color: #cbd5e1;
+  color: #334155;
+}
+.food-links a.backup-spot span {
+  color: #64748b;
+}
 .route-compare {
   width: 100%;
   border-collapse: collapse;
@@ -1281,6 +1301,14 @@ h3 { font-size: 19px; line-height: 1.5; margin-bottom: 8px; }
 @media (max-width: 700px) {
   .kpi-grid, .rule-grid, .spicy-grid, .fac-grid { grid-template-columns: 1fr; }
   .weather-days { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .route-compare { font-size: 12px; }
+  .route-compare th, .route-compare td { padding: 7px 6px; line-height: 1.45; }
+  .route-compare th:first-child, .route-compare td:first-child { white-space: nowrap; width: 1%; }
+  .plan-card { padding: 11px 12px; }
+  .driver-th { font-size: 20px; }
+  .spicy-th { font-size: 19px; }
+  .w-tab, .w-refresh { min-height: 34px; }
+  .food-links a { min-height: 52px; }
   .top { height: 60px; padding: 0 16px; gap: 8px; }
   .brand { font-size: 18px; gap: 7px; }
   .brand-icon { width: 29px; height: 29px; line-height: 29px; font-size: 17px; }
