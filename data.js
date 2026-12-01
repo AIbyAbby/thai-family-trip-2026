@@ -49,28 +49,10 @@ window.TRAVEL={
       "stay": "Centre Point Sukhumvit 10",
       "stops": [
         {
-          "id": "d1-0",
-          "time": "05:40",
-          "name": "1968 新店站發車",
-          "detail": "依提供班次：捷運新店站發車；你們在東森廣場上車。",
-          "extra": [],
-          "modes": [],
-          "status": "建議安排"
-        },
-        {
-          "id": "d1-1",
-          "time": "05:45～05:50",
-          "name": "東森廣場候車",
-          "detail": "提前 5～10 分鐘準備行李與車資。",
-          "extra": [],
-          "modes": [],
-          "status": "建議安排"
-        },
-        {
           "id": "d1-2",
           "time": "05:55",
-          "name": "東森廣場上車 → 桃園機場",
-          "detail": "1968 機場巴士；到站受路況影響，依航班航廈下車。",
+          "name": "東森廣場搭 1968 → 桃園機場",
+          "detail": "05:45 東森廣場候車（05:40 新店站發車），於桃園機場第一航廈下車。",
           "extra": [],
           "modes": [],
           "status": "建議安排"
@@ -79,7 +61,7 @@ window.TRAVEL={
           "id": "d1-3",
           "time": "抵達機場後",
           "name": "報到、託運、安檢",
-          "detail": "抵達後直接辦理；巴士到達時間尚未確認，請留意航空公司報到截止。",
+          "detail": "星宇航空 JX741，建議事先線上報到並核對電子機票與登機門；行動電源與鋰電池務必放隨身行李。",
           "extra": [],
           "modes": [],
           "status": "建議安排"
@@ -88,7 +70,8 @@ window.TRAVEL={
           "id": "d1-4",
           "time": "09:50～12:55",
           "name": "JX741 桃園 → 曼谷",
-          "detail": "依提供時間：09:50 台灣起飛、12:55 泰國抵達；航班號仍請核對電子機票。",
+          "detail": "快到曼谷時先在機上上廁所，抵達 BKK 後直接快步去排隊出關；機上先準備好 TDAC 入境確認畫面與飯店英文地址（泰國比台灣慢 1 小時）。",
+          "tip": "降落前 30 分鐘先在機上上廁所，下機直接快步衝海關，能省下不少排隊時間。",
           "extra": [],
           "modes": [],
           "status": "建議安排"
@@ -96,9 +79,13 @@ window.TRAVEL={
         {
           "id": "d1-5",
           "time": "12:55～14:20",
-          "name": "入境、領行李、換匯",
-          "detail": "至 B1 機場快線附近比較匯率；SIM 在台灣購買，依商品規則啟用。",
-          "extra": [],
+          "name": "入境、領兔子卡、B1 換匯",
+          "detail": "1. 領兔子卡：出關領完行李後，在素萬那普機場（BKK）二樓到達大廳 1 號門（緊鄰 KBank 櫃檯）出示 Klook 憑證與護照換取兔子卡。",
+          "tip": "先在 2 樓 1 號門領完兔子卡，再沿 B1 Airport Rail Link 指標下去換匯，順手換 100／500 小鈔。",
+          "extra": [
+            "2. B1 換匯：走出大廳後，沿著 B1 / Airport Rail Link（Train to City）指標搭手扶梯或電梯往下到 B1，往機場快線方向走即可看到換匯櫃檯（如 SuperRich 橘標、Happy Rich），須出示護照，順便換 100／500 泰銖小鈔。",
+            "3. Klook 憑證檢查：趁機場有網路，確認 Klook App 內已購票券（遊船、飯店、交通等）並截圖備用。"
+          ],
           "modes": [],
           "status": "建議安排",
           "map": "https://www.google.com/maps/dir/?api=1&destination=Suvarnabhumi+Airport&hl=zh-TW",
@@ -125,7 +112,7 @@ window.TRAVEL={
           "id": "d1-7",
           "time": "15:50～16:30",
           "name": "入住、休息",
-          "detail": "抵達較晚時，晚餐出發時間順延。",
+          "detail": "出示護照與訂房憑證辦理入住；順便向櫃檯確認飯店接駁車到巷口／BTS Asok 的時間與上車位置。",
           "extra": [],
           "modes": [],
           "status": "建議安排",
@@ -153,12 +140,10 @@ window.TRAVEL={
           "time": "17:30～19:00",
           "name": "朱拉隆功大學美食一條街晚餐",
           "detail": "導航搜尋 Banthat Thong Road，不是大學校園；挑幾家分食。",
+          "tip": "18:00 後名店容易排隊，17:30 一到先去想吃的熱門店抽號碼牌，邊等邊買烤麵包或蛋塔分食。",
           "extra": [],
           "modes": [],
-          "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Banthat+Thong+Road+Bangkok&travelmode=walking&hl=zh-TW",
-          "place": "Banthat Thong Road Bangkok",
-          "mode": "walking"
+          "status": "建議安排"
         },
         {
           "id": "d1-10",
@@ -239,6 +224,7 @@ window.TRAVEL={
           "time": "09:30～12:30",
           "name": "恰圖恰週末市場",
           "detail": "自由逛街，預先儲存午餐餐廳地圖。",
+          "tip": "逛到 12:15～12:25 左右收尾，剛好從 Gate 3 出來，步行約 5 分鐘就是 BTS Mo Chit 站。",
           "extra": [],
           "modes": [],
           "status": "建議安排",
@@ -247,22 +233,10 @@ window.TRAVEL={
           "mode": "walking"
         },
         {
-          "id": "d2-3",
-          "time": "12:30～13:00",
-          "name": "前往 Lay Lao 集合",
-          "detail": "目標 12:50 抵達；交通依訂位分店位置確認，若距離較遠需提早離開市場。",
-          "extra": [],
-          "modes": [],
-          "status": "待確認",
-          "map": "https://maps.app.goo.gl/AcCx8vHzaena18SW9?g_st=ic",
-          "place": "Lay Lao 訂位集合地圖",
-          "mapLabel": "開啟餐廳集合地圖"
-        },
-        {
           "id": "d2-4",
           "time": "13:00～14:15",
           "name": "Lay Lao 午餐 已預訂",
-          "detail": "大家一起用餐；餐廳集合地圖見文末連結。",
+          "detail": "大家一起用餐；從恰圖恰 Gate 3 步行至 BTS Mo Chit 站搭 2 站到 BTS Ari 站 3 號出口，步行約 5 分鐘即達。",
           "extra": [],
           "modes": [],
           "status": "已預約",
@@ -275,20 +249,26 @@ window.TRAVEL={
           "id": "d2-5",
           "time": "14:15～15:45",
           "name": "前往鄭王廟",
-          "detail": "銜接 MRT 至 Sanam Chai → 步行 Tha Tien 碼頭 → 搭渡輪過河至鄭王廟。時間暫估，依餐廳分店補足起點。",
-          "extra": [],
-          "modes": [
-            "MRT",
-            "步行",
-            "渡輪"
+          "detail": "方案 A｜大眾運輸（約 55～65 分，77 泰銖／人）：從 Lay Lao 走 5 分鐘至 BTS Ari → 往南 5 站到 Siam 站內轉深綠線 → 6 站至 Saphan Taksin（2 號出口，BTS 47 銖刷兔子卡）→ 中央碼頭搭藍旗觀光船（30 銖現金）北上直達鄭王廟碼頭。",
+          "extra": [
+            "方案 B｜Grab／Bolt 直達（約 25～40 分，約 200～280 泰銖）：直接在 Lay Lao 門口上車，目的地設 Wat Arun Ratchawararam；若當下叫車顯示塞車逾 50 分改搭方案 A。"
           ],
-          "status": "待確認"
+          "modes": [
+            "BTS",
+            "藍旗船",
+            "Grab"
+          ],
+          "status": "建議安排",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Lay+Lao+Ari+Bangkok&destination=Wat+Arun+Ratchawararam+Bangkok&travelmode=transit&hl=zh-TW",
+          "place": "Wat Arun Ratchawararam (วัดอรุณราชวราราม)",
+          "mapLabel": "Google 路線導航"
         },
         {
           "id": "d2-6",
           "time": "15:45～16:45",
           "name": "鄭王廟參觀",
-          "detail": "欣賞建築、拍照；衣著遮肩、過膝。",
+          "detail": "開放 08:00～18:00（最後售票約 17:30）；門票 200 泰銖／人（現場現金）。欣賞建築、拍照；衣著需遮肩、過膝。",
+          "tip": "最晚 16:40 往碼頭移動避開夕陽散場排隊潮；上藍旗觀光船時確認往 ICONSIAM（南下方向）。",
           "extra": [],
           "modes": [],
           "status": "建議安排",
@@ -315,6 +295,7 @@ window.TRAVEL={
           "time": "17:30～19:45",
           "name": "ICONSIAM 逛街、小吃、休息",
           "detail": "少量小吃墊胃；若票券要求提前換票，先辦理再逛街。",
+          "tip": "逛到 19:15 左右先派 1 人去 G 樓戶外 4 號碼頭換實體票，19:50 再全家一起去 Pier 4 排隊登船最從容。",
           "extra": [],
           "modes": [],
           "status": "建議安排",
@@ -357,13 +338,17 @@ window.TRAVEL={
           "time": "22:15 以後",
           "name": "返回曼谷飯店",
           "detail": "若回 ICONSIAM：Gold Line Charoen Nakhon → Krung Thon Buri；轉 BTS 往 National Stadium 至 Siam，再轉往 Kheha 至 Asok。含步行轉乘估 65～95 分鐘；確認各段末班車，銜接不及改 Grab 汽車。",
+          "tip": "下船已晚且走了一整天，4 人直接叫 Grab／Bolt 回飯店最省體力，不用再轉乘三次捷運。",
           "extra": [],
           "modes": [
             "BTS",
             "Grab",
             "步行"
           ],
-          "status": "建議安排"
+          "status": "建議安排",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=ICONSIAM+Bangkok&destination=Centre+Point+Sukhumvit+10&hl=zh-TW",
+          "place": "Centre Point Hotel Sukhumvit 10",
+          "mapLabel": "回飯店 Google 導航"
         }
       ],
       "bring": [
@@ -406,6 +391,7 @@ window.TRAVEL={
           "time": "10:00～11:00",
           "name": "退房、等候包車",
           "detail": "檢查護照、保險箱、充電器與行李。",
+          "tip": "10:40 前退房並清空保險箱與插座；10:50 推行李到大廳，打開司機聯絡訊息核對車牌。",
           "extra": [],
           "modes": [
             "包車"
@@ -483,17 +469,20 @@ window.TRAVEL={
           "id": "d3-7",
           "time": "18:00～19:30",
           "name": "泰式料理晚餐",
-          "detail": "餐廳待選；海鮮先確認重量與價格。",
+          "detail": "這晚先不點活海鮮（留給 12/8 納庫阿海鮮市場），改吃明碼標價的家常泰菜或海景餐廳。",
           "extra": [],
           "modes": [],
-          "status": "待確認"
+          "status": "建議安排"
         },
         {
           "id": "d3-8",
           "time": "19:30～20:30",
           "name": "Walking Street 步行街",
-          "detail": "欣賞夜間街景，依家人體力調整。",
-          "extra": [],
+          "detail": "全長約 500～700m，19:00 後封街亮燈；單純散步拍照來回約 40～60 分剛好。① 北端大拱門合照 → ② 沿主街逛霓虹海與海景餐廳 → ③ 走到音樂酒吧尾端折返，往右走 3 分接 Second Rd 搭車。",
+          "tip": "遇到拉客微笑搖手說 \"No, thank you\" 繼續走即可；隨身包背前方。",
+          "extra": [
+            "裡面有什麼可逛：非傳統買衣服夜市，而是霓虹夜生活街（19:00～凌晨 2 點）；主要看巨型發光招牌、開放式 Live Band 樂團、街頭表演、土耳其冰淇淋與香蕉煎餅小攤（標準逛吃夜市排在隔天 12/8 飛機夜市）。"
+          ],
           "modes": [
             "步行"
           ],
@@ -507,6 +496,7 @@ window.TRAVEL={
           "time": "20:30～21:15",
           "name": "返回飯店附近",
           "detail": "至 Second Road 往北方向搭共乘雙條車；確認到 Terminal 21／海豚圓環附近，不順路改叫車。",
+          "tip": "回程要走到 Second Road（二路）搭往北的雙條車；快到海豚圓環／Terminal 21 前按鈴下車，給司機每人 10 泰銖零錢。",
           "extra": [],
           "modes": [
             "雙條車"
@@ -519,8 +509,9 @@ window.TRAVEL={
         {
           "id": "d3-10",
           "time": "21:15～22:15",
-          "name": "飯店內高空酒吧欣賞夜景",
-          "detail": "返回 Grande Centre Point Pattaya 後，在飯店內前往高空酒吧，不需另外搭車；樓層、營業時間與消費方式向櫃檯確認。",
+          "name": "飯店 32F The Sky 32 欣賞夜景",
+          "detail": "返回 Grande Centre Point Pattaya 後搭電梯直達 32 樓 The Sky 32（17:00～24:00），賞 360 度芭達雅灣夜景，免另外搭車。",
+          "tip": "館內不販售酒精飲料但可自帶酒；衣著請避免拖鞋或無袖上衣。",
           "extra": [],
           "modes": [],
           "status": "建議安排"
@@ -528,8 +519,10 @@ window.TRAVEL={
         {
           "id": "d3-11",
           "time": "22:15 以後",
-          "name": "回房休息",
-          "detail": "在飯店內返回房間，不需另外安排交通。",
+          "name": "回房休息、決定 12/8 真理寺門票",
+          "detail": "在飯店內返回房間，不需另外安排交通；睡前一起決定隔天 12/8 是否前往真理寺。",
+          "tip": "線上購票（Klook／KKday）通常規定須於入場前 1～2 小時下單才生效，不可到門口才現買現用；現場購票原價 500 泰銖／人。",
+          "critical": "🎫 今晚決定 12/8 真理寺｜要去就直接線上買票",
           "extra": [],
           "modes": [],
           "status": "建議安排"
@@ -541,8 +534,8 @@ window.TRAVEL={
         "防曬、飲用水"
       ],
       "alert": [
-        "11:00 包車出發",
-        "退房後在確認的接送位置集合。"
+        "11:00 包車出發｜今晚決定 12/8 真理寺",
+        "退房後準時搭包車；睡前決定明天是否去真理寺並先線上買票。"
       ],
       "fallback": "若路上塞車，先縮短海灘與步行街停留，飯店內高空酒吧依體力與營業時間調整。",
       "backup": "雙條車先確認共乘路線；要求專程送到指定地點可能按包車收費。12／8 已安排按摩，本晚不再加排。"
@@ -574,7 +567,8 @@ window.TRAVEL={
           "id": "d4-1",
           "time": "09:15～10:00",
           "name": "前往真理寺、購票報到",
-          "detail": "Grab／Bolt 汽車，車程估 15～25 分鐘，另留候車與入場時間。",
+          "detail": "Grab／Bolt 汽車（距離約 4.5 km，實際車程 12～18 分，含等車抓 20～25 分，約 100～150 銖／車），另留報到與入場時間。",
+          "tip": "門票已排在 12/7 晚上決定再買；若臨時現場購票原價 500 泰銖／人。",
           "extra": [],
           "modes": [
             "Grab",
@@ -590,6 +584,7 @@ window.TRAVEL={
           "time": "10:00～11:45",
           "name": "真理寺參觀",
           "detail": "欣賞木雕與海景；依現場導覽、安全規定參觀，衣著遮肩過膝。",
+          "tip": "靠海日曬強記得補水戴帽；逛到 11:35 往出口走並先開 Grab／Bolt 叫車，出門口剛好接上。",
           "extra": [],
           "modes": [],
           "status": "建議安排",
@@ -601,7 +596,7 @@ window.TRAVEL={
           "id": "d4-3",
           "time": "11:45～12:15",
           "name": "前往納庫阿海鮮市場",
-          "detail": "Grab／Bolt 汽車，含候車預留 30 分鐘。",
+          "detail": "Grab／Bolt 汽車（距離約 3 km，實際車程 8～12 分，含等車抓 15～20 分，約 80～120 銖／車）。",
           "extra": [],
           "modes": [
             "Grab",
@@ -628,7 +623,7 @@ window.TRAVEL={
           "id": "d4-5",
           "time": "13:30～14:00",
           "name": "返回飯店",
-          "detail": "搭 Grab／Bolt 汽車。",
+          "detail": "搭 Grab／Bolt 汽車（距離約 4.5～5 km，實際車程 12～18 分，含等車抓 20～25 分，約 100～150 銖／車）。",
           "extra": [],
           "modes": [
             "Grab",
@@ -670,6 +665,7 @@ window.TRAVEL={
           "time": "15:30～16:30",
           "name": "Big C 伴手禮採買",
           "detail": "含購物與結帳。",
+          "tip": "採買到 16:15 左右準備去排隊結帳，買完先走回飯店放戰利品再輕裝去逛夜市。",
           "extra": [
             "帶購物袋與採買清單，留意行李剩餘重量；買完先回飯店放東西。"
           ],
@@ -736,6 +732,7 @@ window.TRAVEL={
           "time": "18:30～19:15",
           "name": "夜市散步、拍照",
           "detail": "飯後悠閒逛街。",
+          "tip": "18:30 前吃完晚餐、七分飽最舒服；19:15 準時離開夜市走回 Terminal 21，剛好 19:45 前到 Let's Relax 報到。",
           "extra": [],
           "modes": [],
           "status": "建議安排",
@@ -761,7 +758,7 @@ window.TRAVEL={
           "id": "d4-15",
           "time": "20:00～22:15",
           "name": "Let’s Relax 已預約",
-          "detail": "Terminal 21 Pattaya 分店；Golfer's Heaven 高爾夫者天堂，135 分鐘：足底按摩＋芳香熱石精油按摩。",
+          "detail": "Terminal 21 Pattaya 分店（1F 義大利區，連通 Grande Centre Point 飯店通道旁）；Golfer's Heaven 高爾夫者天堂，135 分鐘：足底按摩＋芳香熱石精油按摩。",
           "extra": [
             "晚餐盡量 18:30 前吃完，避免過飽；療程後另留更衣時間。"
           ],
@@ -796,7 +793,7 @@ window.TRAVEL={
         "Terminal 21 分店，19:45 前報到。"
       ],
       "fallback": "Big C 買比較久，先縮短 Terminal 21 逛街，保留早吃晚餐與按摩報到。",
-      "backup": "採買較久就縮短 Terminal 21 逛街，保留晚餐與按摩報到時間。四方水上市場、中天海灘列備案。"
+      "backup": "採買較久就縮短 Terminal 21 逛街，保留晚餐與按摩報到時間。"
     },
     {
       "id": "d5",
@@ -826,6 +823,7 @@ window.TRAVEL={
           "time": "10:30～11:30",
           "name": "退房、等候包車",
           "detail": "確認行李與接送位置。",
+          "tip": "11:15 前辦好退房並將大行李與伴手禮清點到大廳，核對包車司機與車牌。",
           "extra": [],
           "modes": [
             "包車"
@@ -876,8 +874,8 @@ window.TRAVEL={
         {
           "id": "d5-5",
           "time": "15:30～16:00",
-          "name": "四面佛參拜",
-          "detail": "若 12／5 已去過就跳過，直接去 CentralWorld。",
+          "name": "四面佛參拜／LV 展覽（免費須預約）",
+          "detail": "奇隆站空橋直達 Gaysorn Amarin（LV The Place 展覽開到 20:00，免費建議官網先預約）與路口四面佛；若 12／5 已拜過四面佛可直接看展或往 CentralWorld。",
           "extra": [],
           "modes": [],
           "status": "建議安排",
@@ -888,8 +886,8 @@ window.TRAVEL={
         {
           "id": "d5-6",
           "time": "16:00～17:00",
-          "name": "CentralWorld 用餐、散步",
-          "detail": "午餐較晚；可順路看象神、愛神廣場。",
+          "name": "CentralWorld 用餐、聖誕飄雪",
+          "detail": "午餐較晚；可順看象神、愛神廣場與聖誕燈海，17:00～20:00 廣場有限定人造飄雪與巨型聖誕樹點燈。",
           "extra": [],
           "modes": [],
           "status": "建議安排",
@@ -928,6 +926,7 @@ window.TRAVEL={
           "time": "18:00～18:30",
           "name": "Siam Center → Siam Discovery",
           "detail": "往西依序逛，相鄰商場步行約 3～5 分鐘。",
+          "tip": "若臨時想看 19:50 無人機備案，17:40 前就要離開商圈去搭車；否則就悠閒逛完吃晚餐再回飯店。",
           "extra": [],
           "modes": [
             "步行"
@@ -940,11 +939,11 @@ window.TRAVEL={
         {
           "id": "d5-10",
           "time": "18:30～19:00",
-          "name": "特色景點或休息",
-          "detail": "Siam Square 街區，或 BACC 藝術文化中心擇一；BACC 當日開放時間待確認。",
+          "name": "BACC 美術館或 Siam Square 街區",
+          "detail": "BACC 曼谷藝術文化中心週三免費開放至 20:00；或逛 Siam Square 潮流步行街、其他備用景點擇一。",
           "extra": [],
           "modes": [],
-          "status": "待確認"
+          "status": "建議安排"
         },
         {
           "id": "d5-11",
@@ -986,8 +985,8 @@ window.TRAVEL={
         "若看無人機，先確認活動及天候"
       ],
       "alert": [
-        "11:30 包車回曼谷",
-        "抵達較晚就縮短購物，無人機是備案。"
+        "17:40 雙路線分流",
+        "路線 1 去看 19:50 鄭王廟無人機；路線 2 留在暹羅商圈好好逛完。"
       ],
       "fallback": "包車晚到先縮短百貨停留；不把完整購物行程和無人機全部加排。",
       "backup": "主行程悠閒購物；無人機看當天體力，替代時段見後表。Big C 已排芭達雅，僅需要補貨再去。",
@@ -1065,6 +1064,7 @@ window.TRAVEL={
           "time": "09:30～10:30",
           "name": "水門購物／按摩二選一",
           "detail": "購物選水門市場、白金商場或 December's，依開店情況；按摩約 45～60 分鐘。",
+          "tip": "購物組 11:00 收尾往午餐點走、按摩組最晚 10:50 結束更衣，11:15 準時會合。",
           "extra": [],
           "modes": [],
           "status": "建議安排"
@@ -1108,6 +1108,7 @@ window.TRAVEL={
           "time": "12:45～13:15",
           "name": "領行李、整理物品",
           "detail": "確認護照、機票、退稅單，整理採買物品。",
+          "tip": "把液體、藥妝與伴手禮全部收進託運箱，最晚 13:15 準時離開飯店往機場快線走。",
           "extra": [],
           "modes": [],
           "status": "建議安排",
@@ -1120,6 +1121,7 @@ window.TRAVEL={
           "time": "13:15～13:45",
           "name": "前往 ARL、購票候車",
           "detail": "找 ARL Phaya Thai A8／Airport Rail Link 指標；含拖行李、搭電梯與候車。搭 ARL，不是 BTS。",
+          "tip": "認明「Airport Rail Link」標示勿走進 BTS；備好 45 泰銖零錢／鈔票買票，起站早排門邊較易有座位。",
           "extra": [],
           "modes": [
             "步行",
@@ -1159,6 +1161,7 @@ window.TRAVEL={
           "time": "14:30 起",
           "name": "退稅查驗、報到託運",
           "detail": "優先完成手續；需查驗的商品先處理再託運。以 14:40 前抵達出境大廳為最晚規劃目標。",
+          "tip": "有退稅商品務必「託運前」先帶行李到 4 樓 VAT Refund 海關櫃檯蓋章，蓋完才能掛行李！",
           "extra": [],
           "modes": [],
           "status": "建議安排"

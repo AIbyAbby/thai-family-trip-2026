@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" role="img" aria-label="芭達雅 Terminal 21 樓層美食示意圖">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif; }
+    </style>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#155f72" />
+    </marker>
+  </defs>
+
+  <!-- 背景 -->
+  <rect x="0" y="0" width="680" height="420" rx="14" fill="#ffffff" stroke="#dae4e8" stroke-width="1.5" />
+
+  <!-- 頂部標題與圖例 -->
+  <text x="20" y="28" font-size="14" font-weight="800" fill="#233d48">芭達雅 Terminal 21 樓層美食地圖（飯店直通免曬太陽）</text>
+  <rect x="466" y="16" width="11" height="11" rx="2" fill="#fed7aa" stroke="#d97706" stroke-width="1" />
+  <text x="482" y="26" font-size="11" font-weight="600" fill="#5d737e">3F 美食主力</text>
+  <rect x="562" y="16" width="11" height="11" rx="2" fill="#155f72" />
+  <text x="578" y="26" font-size="11" font-weight="600" fill="#5d737e">飯店直通</text>
+
+  <!-- 頂部：飯店連通層 -->
+  <rect x="20" y="44" width="640" height="44" rx="10" fill="#155f72" />
+  <text x="36" y="64" font-size="12.5" font-weight="800" fill="#ffffff">🏨 Grande Centre Point Pattaya（住宿飯店 · 32F 高空餐廳 / F 樓水上樂園）</text>
+  <text x="36" y="80" font-size="10.5" fill="#d7eef4">飯店與 Terminal 21 商場室內連通，搭電梯下樓吹冷氣直接開吃</text>
+
+  <!-- 左側電梯動線條 -->
+  <rect x="20" y="98" width="64" height="304" rx="10" fill="#f0f7f9" stroke="#b5d6e1" stroke-width="1.2" />
+  <text x="52" y="122" text-anchor="middle" font-size="11" font-weight="800" fill="#155f72">商場</text>
+  <text x="52" y="138" text-anchor="middle" font-size="11" font-weight="800" fill="#155f72">樓層</text>
+  <path d="M 52 152 L 52 380" fill="none" stroke="#155f72" stroke-width="2.2" stroke-dasharray="4 3" marker-end="url(#arrow-teal)" />
+
+  <!-- 3F 舊金山區（美食大本營） -->
+  <rect x="96" y="98" width="564" height="156" rx="12" fill="#fff7ed" stroke="#d97706" stroke-width="1.8" />
+  <rect x="108" y="108" width="144" height="24" rx="6" fill="#d97706" />
+  <text x="180" y="124" text-anchor="middle" font-size="11.5" font-weight="800" fill="#ffffff">3F 舊金山區｜主力美食</text>
+  <text x="264" y="124" font-size="11" font-weight="700" fill="#9a3412">平價美食街＋4 大高評分人氣餐廳都在這一層！</text>
+
+  <!-- 3F 內 5 家店卡片 -->
+  <!-- ① Pier 21（特別醒目） -->
+  <rect x="108" y="140" width="174" height="102" rx="10" fill="#ffffff" stroke="#ea580c" stroke-width="2" />
+  <rect x="116" y="148" width="66" height="18" rx="9" fill="#ffedd5" />
+  <text x="149" y="160.5" text-anchor="middle" font-size="9.5" font-weight="800" fill="#c2410c">最推平價</text>
+  <text x="116" y="184" font-size="13" font-weight="850" fill="#9a3412">① Pier 21 美食街</text>
+  <text x="116" y="202" font-size="10.5" fill="#5c3d22">芒果糯米・燒鴨・炒河粉</text>
+  <text x="116" y="218" font-size="10.5" fill="#5c3d22">先儲值卡、餘額 100% 退現</text>
+  <text x="116" y="234" font-size="10.5" font-weight="700" fill="#c2410c">約 60～120 銖／人</text>
+
+  <!-- ② Savoey -->
+  <rect x="292" y="140" width="174" height="47" rx="9" fill="#ffffff" stroke="#fdba74" stroke-width="1.3" />
+  <text x="302" y="159" font-size="12" font-weight="800" fill="#233d48">② Savoey 上味泰餐館</text>
+  <text x="302" y="177" font-size="10.5" fill="#64748b">海景泰菜・咖哩炒蟹｜400～600銖</text>
+
+  <!-- ③ Kub Kao -->
+  <rect x="476" y="140" width="172" height="47" rx="9" fill="#ffffff" stroke="#fdba74" stroke-width="1.3" />
+  <text x="486" y="159" font-size="12" font-weight="800" fill="#233d48">③ Kub Kao' Kub Pla</text>
+  <text x="486" y="177" font-size="10.5" fill="#64748b">人氣精緻泰菜合菜｜350～500銖</text>
+
+  <!-- ④ Laem Charoen -->
+  <rect x="292" y="195" width="174" height="47" rx="9" fill="#ffffff" stroke="#fdba74" stroke-width="1.3" />
+  <text x="302" y="214" font-size="12" font-weight="800" fill="#233d48">④ Laem Charoen 光海鮮</text>
+  <text x="302" y="232" font-size="10.5" fill="#64748b">招牌魚露炸鱸魚｜400～600銖</text>
+
+  <!-- ⑤ MK 火鍋 -->
+  <rect x="476" y="195" width="172" height="47" rx="9" fill="#ffffff" stroke="#fdba74" stroke-width="1.3" />
+  <text x="486" y="214" font-size="12" font-weight="800" fill="#233d48">⑤ MK 泰式火鍋</text>
+  <text x="486" y="232" font-size="10.5" fill="#64748b">清湯涮肉・燒鴨不辣｜300～450銖</text>
+
+  <!-- 2F 東京區 -->
+  <rect x="96" y="264" width="564" height="40" rx="10" fill="#f8fafb" stroke="#cbd8de" stroke-width="1.2" />
+  <rect x="108" y="273" width="96" height="22" rx="6" fill="#475569" />
+  <text x="156" y="288" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">2F 東京區</text>
+  <text x="218" y="288" font-size="11.5" font-weight="700" fill="#334155">Arno's 牛排漢堡（備選）</text>
+  <text x="366" y="288" font-size="11" fill="#64748b">・日系餐廳與服飾街</text>
+
+  <!-- 1F 義大利區 -->
+  <rect x="96" y="312" width="564" height="40" rx="10" fill="#f8fafb" stroke="#cbd8de" stroke-width="1.2" />
+  <rect x="108" y="321" width="96" height="22" rx="6" fill="#0284c7" />
+  <text x="156" y="336" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">1F 義大利區</text>
+  <text x="218" y="336" font-size="11.5" font-weight="700" fill="#0369a1">🥤 ChaTraMue 手標泰奶</text>
+  <text x="372" y="336" font-size="11" fill="#64748b">・順手買杯半糖泰奶／義式造景拍照</text>
+
+  <!-- G / M 樓 巴黎＆倫敦區 -->
+  <rect x="96" y="360" width="564" height="42" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="1.4" />
+  <rect x="108" y="370" width="96" height="22" rx="6" fill="#15803d" />
+  <text x="156" y="385" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">G / M 樓</text>
+  <text x="218" y="385" font-size="12" font-weight="800" fill="#14532d">⑥ After You 泰奶刨冰</text>
+  <text x="362" y="385" font-size="11" fill="#166534">（約 180～280 銖）· 戶外大飛機打卡廣場</text>
+</svg>

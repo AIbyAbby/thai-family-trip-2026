@@ -1,4 +1,4 @@
-const CACHE = 'thai-travel-v2-20261130-14';
+const CACHE = 'thai-travel-v2-20261201-41';
 const ASSETS = [
   './',
   './index.html',
@@ -11,7 +11,16 @@ const ASSETS = [
   './icon-192.png',
   './icon-512.png',
   './chula-food-guide.png',
-  './chula-food-map.jpg'
+  './chula-food-map.jpg',
+  './chula-route-map.svg',
+  './chatuchak-route-map.svg',
+  './t21-pattaya-food-map.svg',
+  './pattaya-walking-map.svg',
+  './naklua-order-card.svg',
+  './siam-route-map.svg',
+  './massage-sukhumvit10-map.svg',
+  './massage-pattaya-map.svg',
+  './massage-hoteltranz-map.svg'
 ];
 
 self.addEventListener('install', (e) => {

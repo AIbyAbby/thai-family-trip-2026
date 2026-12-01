@@ -195,17 +195,19 @@ h3 { font-size: 19px; line-height: 1.5; margin-bottom: 8px; }
   gap: 7px;
   text-decoration: none;
   border: 0;
-  border-radius: 9px;
-  padding: 10px 12px;
+  border-radius: 10px;
+  padding: 10px 14px;
   font-size: 15px;
   font-weight: 650;
   line-height: 1.4;
+  white-space: nowrap;
   transition: background .15s ease;
 }
 .primary { background: var(--accent); color: #fff; }
 .secondary { background: #edf3f5; color: var(--accent); }
-.actions { display: flex; gap: 8px; flex-wrap: wrap; }
-.actions > * { flex: 1; }
+.actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: stretch; }
+.actions > .primary { flex: 1 1 180px; }
+.actions > .secondary { flex: 0 0 auto; min-width: 104px; }
 
 /* 時間軸 */
 .timeline {
@@ -268,6 +270,20 @@ h3 { font-size: 19px; line-height: 1.5; margin-bottom: 8px; }
   margin: 0 16px 12px;
   border-radius: 8px;
 }
+.tip {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  background: #fefce8;
+  border-left: 3px solid #d97706;
+  color: #713f12;
+  font-size: 13.5px;
+  line-height: 1.55;
+  padding: 8px 12px;
+  margin: 0 16px 12px;
+  border-radius: 0 8px 8px 0;
+}
+.transit .tip { margin: 0 0 10px; }
 
 .transit { background: transparent; border: 0; box-shadow: none; margin: -3px 0 14px; }
 .transit:before { background: #9ab4c0; width: 8px; height: 8px; left: -28px; }
@@ -277,9 +293,9 @@ h3 { font-size: 19px; line-height: 1.5; margin-bottom: 8px; }
 .transit .expand-hint { display: none; }
 .transit .tags { display: flex; margin-top: 5px; }
 .transit .detail-body { background: #fff; border: 1px solid var(--line); padding: 14px; border-radius: 10px; }
-.transit .actions { padding: 0 0 7px; }
+.transit .actions { padding: 4px 0 8px; }
 .transit .primary { background: #e8f2f5; color: #155f72; }
-.transit .secondary { background: transparent; }
+.transit .secondary { background: #edf3f5; color: var(--accent); }
 .transit .tag { background: #e7eef1; }
 
 /* 折疊區塊 */
@@ -287,24 +303,45 @@ h3 { font-size: 19px; line-height: 1.5; margin-bottom: 8px; }
 .fold > summary { cursor: pointer; padding: 16px; font-size: 16px; font-weight: 650; min-height: 52px; }
 .fold > .detail-body { padding: 0 16px 16px; }
 
-/* 朱拉美食區塊 */
-.food-section { border-top: 1px solid var(--line); margin: 0 16px; }
-.food-section > summary { padding: 14px 26px 14px 0; font-size: 15px; font-weight: 700; }
-.food-section .detail-body { padding: 0 0 16px; }
-.food-links { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 12px 0; }
+/* 朱拉美食與重點導覽區塊 */
+.food-section {
+  background: #fff7ed;
+  border: 1px solid #f5cba0;
+  border-radius: 12px;
+  margin: 0 16px 15px;
+  overflow: hidden;
+}
+.food-section > summary {
+  background: #ffedd5;
+  color: #9a4412;
+  padding: 13px 40px 13px 16px;
+  font-size: 15px;
+  font-weight: 750;
+  transition: background .15s ease;
+}
+.food-section > summary:after {
+  color: #b45309;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.food-section .detail-body { padding: 12px 14px 14px; }
+.food-links { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0 0 12px; }
 .food-links a {
   display: block;
-  border: 1px solid #c9dfe6;
+  border: 1px solid #f3cfa8;
   border-radius: 9px;
-  padding: 12px;
-  color: #155f72;
+  padding: 11px 12px;
+  color: #8c3d10;
   text-decoration: none;
   font-size: 15px;
   font-weight: 650;
-  background: #f0f7f9;
+  background: #fff;
+  transition: border-color .15s ease, background .15s ease;
 }
-.food-links span { display: block; font-weight: 400; font-size: 12px; color: #516d79; margin-top: 5px; }
+.food-links span { display: block; font-weight: 500; font-size: 12px; color: #b45309; margin-top: 4px; }
 .food-images { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.food-images.single { grid-template-columns: 1fr; margin-top: 10px; }
 .food-img-btn {
   display: block;
   width: 100%;
@@ -634,6 +671,575 @@ h3 { font-size: 19px; line-height: 1.5; margin-bottom: 8px; }
   font-weight: 700;
 }
 
+/* 交通雙方案對照表與條列步驟 */
+.route-compare {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  margin: 4px 0 12px;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+.route-compare th,
+.route-compare td {
+  padding: 8px 10px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+.route-compare th {
+  background: var(--soft);
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 12px;
+}
+.route-compare tr:last-child td { border-bottom: 0; }
+.route-compare small { color: var(--muted); font-size: 11px; }
+
+/* 方案卡片、編號步驟與重點指標 */
+.plan-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 13px 14px;
+  margin: 10px 0;
+}
+.plan-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-bottom: 9px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+.plan-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--ink);
+}
+.pill-meta {
+  display: inline-block;
+  background: var(--soft);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+.step-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 9px;
+}
+.step-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--ink);
+}
+.step-num {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+}
+.bullet-list {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--ink);
+}
+.bullet-list li { margin-bottom: 4px; }
+.bullet-list li:last-child { margin-bottom: 0; }
+
+/* 藍旗觀光船膠囊列 */
+.boat-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 4px 0 10px;
+}
+.boat-meta span {
+  background: #edf6fa;
+  border: 1px solid #c5dfe9;
+  color: #0e4f63;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.boat-note {
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #78350f;
+  margin: 8px 0 4px !important;
+}
+
+/* 兔子卡 KPI 與可刷/不可刷對照 */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 4px 0 12px;
+}
+.kpi-box {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+.kpi-box.accent {
+  background: var(--soft);
+  border-color: #b5d6e1;
+}
+.kpi-box small {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 3px;
+}
+.kpi-box strong {
+  display: block;
+  font-size: 20px;
+  font-weight: 850;
+  color: var(--accent);
+  line-height: 1.25;
+}
+.kpi-box span {
+  display: block;
+  font-size: 11.5px;
+  color: var(--muted);
+  margin-top: 4px;
+  line-height: 1.4;
+}
+.rule-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 10px;
+}
+.rule-box {
+  border-radius: 10px;
+  padding: 11px 12px;
+  font-size: 13px;
+  line-height: 1.55;
+}
+.rule-box.ok {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #14532d;
+}
+.rule-box.no {
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  color: #7c2d12;
+}
+.rule-title {
+  font-size: 13px;
+  font-weight: 800;
+  margin: 0 0 6px !important;
+}
+.rule-box ul {
+  margin: 0;
+  padding-left: 16px;
+}
+.rule-box li { margin-bottom: 4px; }
+.rule-box li:last-child { margin-bottom: 0; }
+
+/* 飯店可用公設卡片 */
+.fac-section {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.fac-head {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--accent);
+  margin: 0 0 10px !important;
+}
+.fac-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.rail .fac-grid {
+  grid-template-columns: 1fr;
+}
+.fac-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: #f8fbfc;
+  border: 1px solid #dcebf0;
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+.fac-ico {
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: var(--soft);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+.fac-item strong {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 750;
+  color: var(--ink);
+  margin-bottom: 2px;
+}
+.fac-item p {
+  margin: 0 !important;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.fac-fold {
+  margin-top: 12px;
+  border: 1px solid #dcebf0;
+  border-radius: 10px;
+  background: #f8fbfc;
+  overflow: hidden;
+}
+.fac-fold > summary {
+  cursor: pointer;
+  padding: 9px 12px;
+  font-size: 13px;
+  font-weight: 750;
+  color: var(--accent);
+  list-style: none;
+}
+.fac-fold > summary::-webkit-details-marker { display: none; }
+.fac-fold-body {
+  padding: 0 10px 10px;
+}
+
+/* 總覽即時天氣卡片 */
+.weather-card {
+  background: linear-gradient(135deg, #f0f8fb 0%, #ffffff 55%, #f6fafb 100%);
+  border: 1px solid #c5dfe9;
+  border-radius: 16px;
+  padding: 16px 18px;
+  margin: 0 0 22px;
+  box-shadow: 0 2px 10px rgba(21, 95, 114, .06);
+}
+.weather-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.weather-head h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--ink);
+}
+.weather-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.w-tab {
+  background: #fff;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 12.5px;
+  font-weight: 700;
+}
+.w-tab.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.w-refresh {
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--accent);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.weather-now {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding-bottom: 14px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #dcebf0;
+}
+.weather-main {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.weather-ico {
+  font-size: 40px;
+  line-height: 1;
+}
+.weather-temp {
+  font-size: 30px;
+  font-weight: 850;
+  color: var(--accent);
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.weather-desc {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  margin-top: 3px;
+}
+.weather-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.weather-stats span {
+  background: #fff;
+  border: 1px solid #dcebf0;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 650;
+  padding: 4px 9px;
+  border-radius: 8px;
+}
+.weather-days {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+}
+.weather-day {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 8px 6px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+.weather-day.trip-day {
+  background: #eef7fa;
+  border-color: #9ecbd9;
+}
+.wd-date {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.wd-date small {
+  color: var(--muted);
+  font-weight: 500;
+}
+.wd-ico {
+  font-size: 20px;
+  line-height: 1.2;
+}
+.wd-temp {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.wd-temp small {
+  color: var(--muted);
+  font-weight: 600;
+}
+.wd-rain {
+  font-size: 11px;
+  color: #0369a1;
+  font-weight: 650;
+}
+.weather-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.weather-foot small {
+  font-size: 11.5px;
+  color: #6b808b;
+}
+.weather-loading {
+  text-align: center;
+  padding: 18px 8px;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+/* 點餐辣度泰文＋英文小卡 */
+.spicy-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 4px 0 8px;
+}
+.spicy-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 13px;
+}
+.spicy-card.mild {
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+}
+.spicy-card.warm {
+  background: #fff7ed;
+  border-color: #fed7aa;
+}
+.spicy-label {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--ink);
+  margin: 0 0 4px !important;
+}
+.spicy-th {
+  font-size: 22px;
+  font-weight: 850;
+  color: #111827;
+  line-height: 1.3;
+  margin: 0 0 4px !important;
+}
+.spicy-en {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--accent);
+  margin: 0 0 2px !important;
+}
+.spicy-pron {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0 !important;
+}
+
+/* 飯店嘟嘟車英文小抄 */
+.phrase-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin: 0 0 10px;
+}
+.phrase-card.highlight {
+  background: #f6fbfd;
+  border-color: #b5d6e1;
+}
+.phrase-tag {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--accent);
+  margin: 0 0 5px !important;
+}
+.phrase-en {
+  font-size: 15px;
+  font-weight: 750;
+  color: #111827;
+  line-height: 1.5;
+  margin: 0 0 4px !important;
+}
+.phrase-zh {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0 !important;
+}
+.phrase-short {
+  font-size: 13px;
+  color: var(--ink);
+  background: #fff;
+  border: 1px dashed #b5d6e1;
+  border-radius: 8px;
+  padding: 7px 10px;
+  margin: 8px 0 10px !important;
+}
+
+/* 給司機看大字卡 */
+.driver-card {
+  background: #fff;
+  border: 2px solid var(--accent);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 4px 0 8px;
+}
+.driver-eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  color: var(--accent);
+  margin: 0 0 6px !important;
+}
+.driver-th {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.35;
+  color: #111827;
+  margin: 0 0 6px !important;
+}
+.driver-en {
+  font-size: 16px;
+  font-weight: 700;
+  color: #334155;
+  margin: 0 0 10px !important;
+}
+.driver-note {
+  background: var(--soft);
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0 0 10px !important;
+}
+.driver-note small {
+  font-weight: 400;
+  color: var(--muted);
+}
+.driver-addr {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0 0 12px !important;
+  word-break: break-word;
+}
+
 /* 提示條 */
 #toast {
   position: fixed;
@@ -653,6 +1259,9 @@ h3 { font-size: 19px; line-height: 1.5; margin-bottom: 8px; }
 
 @media (hover: hover) {
   .primary:hover { background: var(--accent-dark); }
+  .transit .primary:hover { background: #d6e9ef; }
+  .stop .food-section > summary:hover { background: #fed7aa; border-radius: 0; }
+  .food-links a:hover { background: #fffaf5; border-color: #d97706; }
   .day-tile:hover, .day-pager a:hover { border-color: var(--accent); }
   .secondary:hover, .toggle-all-btn:hover, .btn-mini:hover { background: #dfecef; }
   .btn-mini.danger:hover { background: #fee2e2; }
@@ -670,6 +1279,8 @@ h3 { font-size: 19px; line-height: 1.5; margin-bottom: 8px; }
 }
 
 @media (max-width: 700px) {
+  .kpi-grid, .rule-grid, .spicy-grid, .fac-grid { grid-template-columns: 1fr; }
+  .weather-days { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .top { height: 60px; padding: 0 16px; gap: 8px; }
   .brand { font-size: 18px; gap: 7px; }
   .brand-icon { width: 29px; height: 29px; line-height: 29px; font-size: 17px; }
@@ -714,8 +1325,7 @@ h3 { font-size: 19px; line-height: 1.5; margin-bottom: 8px; }
   .panel { padding: 16px; }
   .detail-body { padding-left: 15px; padding-right: 15px; }
   .flight strong { font-size: 16px; }
-  .actions .secondary { flex: 0 1 auto; }
-  .stop .actions .primary { font-size: 14px; }
+  .stop .actions .primary, .stop .actions .secondary { font-size: 14px; }
   .mobile-hotel summary { font-size: 14px; }
   .back-top { right: 14px; bottom: 78px; width: 42px; height: 42px; }
 }
