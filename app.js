@@ -4,7 +4,7 @@ const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 }[c]));
 
-const CACHE_NAME = 'thai-travel-v2-20261201-45';
+const CACHE_NAME = 'thai-travel-v2-20261201-46';
 const CHECK_KEY = 'thai-trip-2026-v2-checks';
 const LEDGER_KEY = 'thai-trip-2026-v2-ledger';
 const RATE_KEY = 'thai-trip-2026-v2-rate';
@@ -230,7 +230,7 @@ function tuktukPhraseSection() {
 }
 
 function rabbitCardSection() {
-  return `<details class="food-section"><summary>🐰 兔子卡儲值建議與 6 天 BTS 車資明細</summary><div class="detail-body"><div class="kpi-grid"><div class="kpi-box accent"><small>建議每人儲值</small><strong>300 泰銖</strong><span>Klook 若已含 200 銖，補 100 銖即可</span></div><div class="kpi-box"><small>表定 6 日 BTS 車資</small><strong>195～290 銖</strong><span>含晚間回程與無人機備案</span></div></div><table class="route-compare"><thead><tr><th>日期</th><th>BTS 搭乘路段</th><th>預估票價</th></tr></thead><tbody><tr><td><strong>12/5（六）</strong></td><td>Asok ⇄ National Stadium（來回各 35）</td><td><strong>70 銖</strong></td></tr><tr><td><strong>12/6（日）</strong></td><td>Mo Chit → Ari（25）<br>Ari → Saphan Taksin（47，叫 Grab 免）</td><td><strong>72 銖</strong></td></tr><tr><td><strong>12/7–12/8</strong></td><td>芭達雅行程（無 BTS）</td><td>0 銖</td></tr><tr><td><strong>12/9（三）</strong></td><td>Phaya Thai → Chit Lom（28）<br>Siam → Phaya Thai（25）</td><td><strong>53 銖</strong></td></tr><tr><td><strong>12/10（四）</strong></td><td>水門步行、返台搭 ARL（不可刷）</td><td>0 銖</td></tr><tr><td><strong>彈性備案</strong></td><td>12/6 晚回飯店（+63）<br>12/9 無人機秀（+32）</td><td>+95 銖</td></tr></tbody></table><div class="rule-grid"><div class="rule-box ok"><p class="rule-title">✅ 可刷兔子卡</p><ul><li>BTS 淺綠線、深綠線、黃金線</li><li>百貨美食街、手標泰奶、星巴克（餘額好消化）</li></ul></div><div class="rule-box no"><p class="rule-title">❌ 不能刷兔子卡</p><ul><li><strong>MRT 藍線</strong>：刷 Visa／Mastercard 感應卡或買代幣</li><li><strong>ARL 機場快線</strong>：現金買代幣（回程 45 銖）</li><li><strong>藍旗觀光船</strong>：碼頭現金買票（30 銖／趟）</li></ul></div></div></div></details>`;
+  return `<details class="food-section"><summary>🐰 兔子卡儲值建議與 6 天 BTS 車資明細</summary><div class="detail-body"><div class="kpi-grid"><div class="kpi-box accent"><small>建議每人儲值</small><strong>300 泰銖</strong><span>Klook 若已含 200 銖，補 100 銖即可</span></div><div class="kpi-box"><small>表定 6 日 BTS 車資</small><strong>195～290 銖</strong><span>含晚間回程與無人機備案</span></div></div><table class="route-compare"><thead><tr><th>日期</th><th>BTS 搭乘路段</th><th>預估票價</th></tr></thead><tbody><tr><td><strong>12/5（六）</strong></td><td>Asok ⇄ National Stadium（來回各 35）</td><td><strong>70 銖</strong></td></tr><tr><td><strong>12/6（日）</strong></td><td>Mo Chit → Ari（25）<br>Ari → Saphan Taksin（47，叫 Grab 免）</td><td><strong>72 銖</strong></td></tr><tr><td><strong>12/7–12/8</strong></td><td>芭達雅行程（無 BTS）</td><td>0 銖</td></tr><tr><td><strong>12/9（三）</strong></td><td>Phaya Thai → Chit Lom（28）<br>Siam → Phaya Thai（25）</td><td><strong>53 銖</strong></td></tr><tr><td><strong>12/10（四）</strong></td><td>水門步行、返台搭 ARL（不可刷）</td><td>0 銖</td></tr><tr><td><strong>彈性備案</strong></td><td>12/6 晚回飯店（+63）<br>12/9 無人機秀（+32）</td><td>+95 銖</td></tr></tbody></table><div class="rule-grid"><div class="rule-box ok"><p class="rule-title">✅ 可刷兔子卡</p><ul><li>BTS 淺綠線、深綠線、黃金線</li><li>百貨美食街、手標泰奶、星巴克（餘額好消化）</li></ul></div><div class="rule-box no"><p class="rule-title">❌ 不能刷兔子卡</p><ul><li><strong>MRT 藍線</strong>：刷 Visa／Mastercard 感應卡或買代幣</li><li><strong>ARL 機場快線</strong>：刷 Visa／Mastercard 實體感應卡（一人一張）或現金買代幣（45 銖）</li><li><strong>藍旗觀光船</strong>：碼頭現金買票（30 銖／趟）</li></ul></div></div></div></details>`;
 }
 
 function watArunTransitHTML() {

@@ -1121,9 +1121,9 @@ window.TRAVEL={
         {
           "id": "d6-8",
           "time": "13:15～13:45",
-          "name": "前往 ARL、購票候車",
-          "detail": "找 ARL Phaya Thai A8／Airport Rail Link 指標；含拖行李、搭電梯與候車。搭 ARL，不是 BTS。",
-          "tip": "認明「Airport Rail Link」標示勿走進 BTS；備好 45 泰銖零錢／鈔票買票，起站早排門邊較易有座位。",
+          "name": "前往 ARL、刷卡進站候車",
+          "detail": "找 ARL Phaya Thai A8／Airport Rail Link 指標；含拖行李、搭電梯與候車。搭 ARL，不是 BTS（不可刷兔子卡）。",
+          "tip": "認明「Airport Rail Link」標示勿走進 BTS；ARL 支援 Visa／Mastercard 實體感應信用卡直接逼卡進出站（一人一張卡、走 EMV 閘門，45 銖，起站早排門邊易有座位；偶有海外卡不過可現金買代幣備用）。",
           "extra": [],
           "modes": [
             "步行",
