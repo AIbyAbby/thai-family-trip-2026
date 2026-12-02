@@ -20,10 +20,10 @@ window.TRAVEL={
   "flights": [
     {
       "day": "12／5 去程",
-      "no": "JX741（航班號待核對）",
-      "from": "桃園 09:50",
+      "no": "星宇航空 JX741（第二航廈 T2）",
+      "from": "桃園 T2 09:50",
       "to": "曼谷 12:55",
-      "note": "時間依最新提供資料；均為當地時間。"
+      "note": "桃園機場第二航廈出發；起降均為當地時間。"
     },
     {
       "day": "12／10 回程",
@@ -52,7 +52,7 @@ window.TRAVEL={
           "id": "d1-2",
           "time": "05:55",
           "name": "東森廣場搭 1968 → 桃園機場",
-          "detail": "05:45 東森廣場候車（05:40 新店站發車），於桃園機場第一航廈下車。",
+          "detail": "05:45 東森廣場候車（05:40 新店站發車），於桃園機場第二航廈（T2）下車。",
           "extra": [],
           "modes": [],
           "status": "建議安排"
@@ -61,7 +61,7 @@ window.TRAVEL={
           "id": "d1-3",
           "time": "抵達機場後",
           "name": "報到、託運、安檢",
-          "detail": "星宇航空 JX741，建議事先線上報到並核對電子機票與登機門；行動電源與鋰電池務必放隨身行李。",
+          "detail": "星宇航空 JX741（桃園機場第二航廈 T2），建議事先線上報到並核對電子機票與登機門；行動電源與鋰電池務必放隨身行李。",
           "extra": [],
           "modes": [],
           "status": "建議安排"
@@ -87,26 +87,24 @@ window.TRAVEL={
             "3. Klook 憑證檢查：趁機場有網路，確認 Klook App 內已購票券（遊船、飯店、交通等）並截圖備用。"
           ],
           "modes": [],
-          "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Suvarnabhumi+Airport&hl=zh-TW",
-          "place": "Suvarnabhumi Airport",
-          "mode": null
+          "status": "建議安排"
         },
         {
           "id": "d1-6",
           "time": "14:20～15:50",
-          "name": "ARL＋MRT 前往飯店",
-          "detail": "ARL Suvarnabhumi A1 → Makkasan A6，約 22～25 分鐘；步行約 8～15 分鐘至 MRT Phetchaburi BL21 → Sukhumvit BL22，1 站。再步行約 15～20 分鐘或銜接飯店接駁。",
+          "name": "ARL＋BTS 前往飯店",
+          "detail": "ARL Suvarnabhumi (A1) → 終點站 Phaya Thai (A8)，7 站約 26～30 分鐘（45 銖，刷感應卡或現金買代幣）；站內空橋轉乘 BTS Phaya Thai (N2) 往 Kheha 方向，搭 6 站到 Nana (E3) 或 7 站到 Asok (E4)（約 12～15 分鐘，刷剛領的兔子卡 35 銖）。出站步行約 5～7 分鐘至素坤逸 10 巷口，再步行或叫飯店免費嘟嘟車入巷。",
           "extra": [],
           "modes": [
             "ARL",
-            "MRT",
+            "BTS",
             "步行"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Centre+Point+Sukhumvit+10&hl=zh-TW",
-          "place": "Centre Point Sukhumvit 10",
-          "mode": null
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Suvarnabhumi+Airport&destination=Centre+Point+Hotel+Sukhumvit+10&travelmode=transit&hl=zh-TW",
+          "mapLabel": "BKK → 飯店導航（ARL＋BTS）",
+          "place": "Centre Point Hotel Sukhumvit 10",
+          "mode": "transit"
         },
         {
           "id": "d1-7",
@@ -115,10 +113,7 @@ window.TRAVEL={
           "detail": "出示護照與訂房憑證辦理入住；順便向櫃檯確認飯店接駁車到巷口／BTS Asok 的時間與上車位置。",
           "extra": [],
           "modes": [],
-          "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Centre+Point+Sukhumvit+10&hl=zh-TW",
-          "place": "Centre Point Sukhumvit 10",
-          "mode": null
+          "status": "建議安排"
         },
         {
           "id": "d1-8",
@@ -131,9 +126,10 @@ window.TRAVEL={
             "步行"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Banthat+Thong+Road+Bangkok&travelmode=transit&hl=zh-TW",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Centre+Point+Hotel+Sukhumvit+10&destination=Banthat+Thong+Road+Bangkok&travelmode=transit&hl=zh-TW",
           "place": "Banthat Thong Road Bangkok",
-          "mode": "transit"
+          "mode": "transit",
+          "mapLabel": "飯店 → 朱拉隆功美食街（BTS＋步行）"
         },
         {
           "id": "d1-9",
@@ -152,12 +148,14 @@ window.TRAVEL={
           "detail": "步行回 National Stadium，往 Bang Wa 1 站至 Siam；轉往 Kheha，4 站到 Asok，再回飯店。",
           "extra": [],
           "modes": [
+            "BTS",
             "步行"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Centre+Point+Sukhumvit+10&travelmode=transit&hl=zh-TW",
-          "place": "Centre Point Sukhumvit 10",
-          "mode": "transit"
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Banthat+Thong+Road+Bangkok&destination=Centre+Point+Hotel+Sukhumvit+10&travelmode=transit&hl=zh-TW",
+          "place": "Centre Point Hotel Sukhumvit 10",
+          "mode": "transit",
+          "mapLabel": "美食街 → 回飯店（BTS＋步行）"
         },
         {
           "id": "d1-11",
@@ -215,9 +213,10 @@ window.TRAVEL={
             "步行"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Kamphaeng+Phet+MRT+Station&travelmode=transit&hl=zh-TW",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Centre+Point+Hotel+Sukhumvit+10&destination=Kamphaeng+Phet+MRT+Station&travelmode=transit&hl=zh-TW",
           "place": "Kamphaeng Phet MRT Station",
-          "mode": "transit"
+          "mode": "transit",
+          "mapLabel": "飯店 → 恰圖恰 MRT 2 號口（MRT）"
         },
         {
           "id": "d2-2",
@@ -226,11 +225,30 @@ window.TRAVEL={
           "detail": "自由逛街，預先儲存午餐餐廳地圖。",
           "tip": "逛到 12:15～12:25 左右收尾，剛好從 Gate 3 出來，步行約 5 分鐘就是 BTS Mo Chit 站。",
           "extra": [],
-          "modes": [],
+          "modes": [
+            "步行"
+          ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Chatuchak+Weekend+Market&travelmode=walking&hl=zh-TW",
-          "place": "Chatuchak Weekend Market",
+          "map": "https://www.google.com/maps/dir/?api=1&destination=Mo+Chit+BTS+Station+Bangkok&travelmode=walking&hl=zh-TW",
+          "mapLabel": "即時定位 → 往 BTS Mo Chit 站（步行）",
+          "place": "BTS Mo Chit Station",
           "mode": "walking"
+        },
+        {
+          "id": "d2-3",
+          "time": "12:30～13:00",
+          "name": "前往 Lay Lao 午餐",
+          "detail": "從恰圖恰 Gate 3 步行約 5 分鐘至 BTS Mo Chit 站（N8），搭往 Kheha 方向 2 站至 BTS Ari 站（N5），走 3 號出口進 Soi Ari 步行約 5 分鐘即達 Lay Lao。",
+          "extra": [],
+          "modes": [
+            "BTS",
+            "步行"
+          ],
+          "status": "建議安排",
+          "map": "https://maps.app.goo.gl/k9SV7GSmh9trBMDTA",
+          "mapLabel": "Mo Chit → Lay Lao 導航（BTS 2 站）",
+          "place": "Lay Lao Ari Bangkok",
+          "mode": "transit"
         },
         {
           "id": "d2-4",
@@ -249,7 +267,7 @@ window.TRAVEL={
           "id": "d2-5",
           "time": "14:15～15:45",
           "name": "前往鄭王廟",
-          "detail": "方案 A｜大眾運輸（約 55～65 分，77 泰銖／人）：從 Lay Lao 走 5 分鐘至 BTS Ari → 往南 5 站到 Siam 站內轉深綠線 → 6 站至 Saphan Taksin（2 號出口，BTS 47 銖刷兔子卡）→ 中央碼頭搭藍旗觀光船（30 銖現金）北上直達鄭王廟碼頭。",
+          "detail": "BTS Ari（5 站）→ Siam 對面轉深綠線（6 站）→ Saphan Taksin 2 號口 → 中央碼頭搭藍旗船（30 銖現金，說 Wat Arun）往北直達鄭王廟。",
           "extra": [
             "方案 B｜Grab／Bolt 直達（約 25～40 分，約 200～280 泰銖）：直接在 Lay Lao 門口上車，目的地設 Wat Arun Ratchawararam；若當下叫車顯示塞車逾 50 分改搭方案 A。"
           ],
@@ -259,9 +277,12 @@ window.TRAVEL={
             "Grab"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&origin=Lay+Lao+Ari+Bangkok&destination=Wat+Arun+Ratchawararam+Bangkok&travelmode=transit&hl=zh-TW",
-          "place": "Wat Arun Ratchawararam (วัดอรุณราชวราราม)",
-          "mapLabel": "Google 路線導航"
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Ari+BTS+Station+Bangkok&destination=Saphan+Taksin+BTS+Station+Bangkok&travelmode=transit&hl=zh-TW",
+          "place": "Saphan Taksin BTS Station",
+          "mapLabel": "BTS Ari → Saphan Taksin（2 號出口）",
+          "map2": "https://www.google.com/maps/dir/?api=1&origin=Saphan+Taksin,+Yan+Nawa,+Sathon,+Bangkok+10120&destination=Wat+Arun+Pier+Bangkok&travelmode=transit&hl=zh-TW",
+          "map2Label": "Saphan Taksin → 鄭王廟（水路藍旗船）",
+          "mode": "transit"
         },
         {
           "id": "d2-6",
@@ -271,10 +292,7 @@ window.TRAVEL={
           "tip": "最晚 16:40 往碼頭移動避開夕陽散場排隊潮；上藍旗觀光船時確認往 ICONSIAM（南下方向）。",
           "extra": [],
           "modes": [],
-          "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Wat+Arun+Bangkok&hl=zh-TW",
-          "place": "Wat Arun Bangkok",
-          "mode": null
+          "status": "建議安排"
         },
         {
           "id": "d2-7",
@@ -286,9 +304,10 @@ window.TRAVEL={
             "藍旗"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=ICONSIAM&hl=zh-TW",
-          "place": "ICONSIAM",
-          "mode": null
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Wat+Arun+Pier+Bangkok&destination=ICONSIAM+Bangkok&travelmode=transit&hl=zh-TW",
+          "place": "ICONSIAM Bangkok",
+          "mode": "transit",
+          "mapLabel": "鄭王廟碼頭 → ICONSIAM（藍旗船）"
         },
         {
           "id": "d2-8",
@@ -298,10 +317,7 @@ window.TRAVEL={
           "tip": "逛到 19:15 左右先派 1 人去 G 樓戶外 4 號碼頭換實體票，19:50 再全家一起去 Pier 4 排隊登船最從容。",
           "extra": [],
           "modes": [],
-          "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=ICONSIAM&hl=zh-TW",
-          "place": "ICONSIAM",
-          "mode": null
+          "status": "建議安排"
         },
         {
           "id": "d2-9",
@@ -317,9 +333,10 @@ window.TRAVEL={
             "Pier 4"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=ICONSIAM+Pier+4+Bangkok&hl=zh-TW",
-          "place": "ICONSIAM Pier 4",
-          "mapLabel": "4 號碼頭導航"
+          "map": "https://www.google.com/maps/dir/?api=1&origin=ICONSIAM+Bangkok&destination=ICONSIAM+Pier+4+Bangkok&travelmode=walking&hl=zh-TW",
+          "place": "ICONSIAM Pier 4 Bangkok",
+          "mapLabel": "ICONSIAM 4 號碼頭步行導航",
+          "mode": "walking"
         },
         {
           "id": "d2-10",
@@ -346,9 +363,10 @@ window.TRAVEL={
             "步行"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&origin=ICONSIAM+Bangkok&destination=Centre+Point+Sukhumvit+10&hl=zh-TW",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=ICONSIAM+Bangkok&destination=Centre+Point+Hotel+Sukhumvit+10&travelmode=transit&hl=zh-TW",
           "place": "Centre Point Hotel Sukhumvit 10",
-          "mapLabel": "回飯店 Google 導航"
+          "mapLabel": "ICONSIAM → 回飯店（BTS／叫車）",
+          "mode": "transit"
         }
       ],
       "bring": [
@@ -360,8 +378,8 @@ window.TRAVEL={
         "13:00 Lay Lao 已訂位",
         "遊船 20:15 開始；19:45 報到須符合票券截止。"
       ],
-      "fallback": "午餐或轉乘延誤時，優先保留遊船換票、報到時間，縮短鄭王廟參觀。",
-      "backup": "鄭王廟為主；臥佛寺、大皇宮列替代備案，不全加排。大皇宮若採用，須確認入場截止，衣著遮肩、長褲或合適長裙。藍旗觀光船與過河渡輪分別購票；晚餐後不再硬排按摩。"
+      "fallback": "",
+      "backup": ""
     },
     {
       "id": "d3",
@@ -408,9 +426,10 @@ window.TRAVEL={
             "包車"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Grande+Centre+Point+Pattaya&hl=zh-TW",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Centre+Point+Hotel+Sukhumvit+10&destination=Grande+Centre+Point+Pattaya&travelmode=driving&hl=zh-TW",
           "place": "Grande Centre Point Pattaya",
-          "mode": null
+          "mode": "driving",
+          "mapLabel": "曼谷飯店 → 芭達雅飯店（包車路線）"
         },
         {
           "id": "d3-3",
@@ -419,10 +438,7 @@ window.TRAVEL={
           "detail": "可先寄放行李；飯店與商場相連，入住時間依現場安排。",
           "extra": [],
           "modes": [],
-          "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Terminal+21+Pattaya&hl=zh-TW",
-          "place": "Terminal 21 Pattaya",
-          "mode": null
+          "status": "建議安排"
         },
         {
           "id": "d3-4",
@@ -431,10 +447,7 @@ window.TRAVEL={
           "detail": "整理行李或享受飯店設施。",
           "extra": [],
           "modes": [],
-          "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Grande+Centre+Point+Pattaya&hl=zh-TW",
-          "place": "Grande Centre Point Pattaya",
-          "mode": null
+          "status": "建議安排"
         },
         {
           "id": "d3-5",
@@ -446,9 +459,10 @@ window.TRAVEL={
             "步行"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Pattaya+Beach+North&travelmode=walking&hl=zh-TW",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Grande+Centre+Point+Pattaya&destination=Pattaya+Beach+North&travelmode=walking&hl=zh-TW",
           "place": "Pattaya Beach North",
-          "mode": "walking"
+          "mode": "walking",
+          "mapLabel": "飯店 → 北芭達雅海灘（步行）"
         },
         {
           "id": "d3-6",
@@ -461,9 +475,10 @@ window.TRAVEL={
             "雙條車"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Walking+Street+Pattaya&hl=zh-TW",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Pattaya+Beach+North&destination=Walking+Street+Pattaya&travelmode=driving&hl=zh-TW",
           "place": "Walking Street Pattaya",
-          "mode": null
+          "mode": "driving",
+          "mapLabel": "北芭達雅海灘 → 步行街（雙條車）"
         },
         {
           "id": "d3-7",
@@ -486,10 +501,7 @@ window.TRAVEL={
           "modes": [
             "步行"
           ],
-          "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Walking+Street+Pattaya&travelmode=walking&hl=zh-TW",
-          "place": "Walking Street Pattaya",
-          "mode": "walking"
+          "status": "建議安排"
         },
         {
           "id": "d3-9",
@@ -502,9 +514,10 @@ window.TRAVEL={
             "雙條車"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Grande+Centre+Point+Pattaya&hl=zh-TW",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Walking+Street+Pattaya&destination=Grande+Centre+Point+Pattaya&travelmode=driving&hl=zh-TW",
           "place": "Grande Centre Point Pattaya",
-          "mode": null
+          "mode": "driving",
+          "mapLabel": "步行街 → 回芭達雅飯店（雙條車）"
         },
         {
           "id": "d3-10",
@@ -537,8 +550,8 @@ window.TRAVEL={
         "11:00 包車出發｜今晚決定 12/8 真理寺",
         "退房後準時搭包車；睡前決定明天是否去真理寺並先線上買票。"
       ],
-      "fallback": "若路上塞車，先縮短海灘與步行街停留，飯店內高空酒吧依體力與營業時間調整。",
-      "backup": "雙條車先確認共乘路線；要求專程送到指定地點可能按包車收費。12／8 已安排按摩，本晚不再加排。"
+      "fallback": "",
+      "backup": ""
     },
     {
       "id": "d4",
@@ -575,9 +588,10 @@ window.TRAVEL={
             "Bolt"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Sanctuary+of+Truth+Pattaya&hl=zh-TW",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Grande+Centre+Point+Pattaya&destination=Sanctuary+of+Truth+Pattaya&travelmode=driving&hl=zh-TW",
           "place": "Sanctuary of Truth Pattaya",
-          "mode": null
+          "mode": "driving",
+          "mapLabel": "飯店 → 真理寺（Grab／Bolt）"
         },
         {
           "id": "d4-2",
@@ -587,10 +601,7 @@ window.TRAVEL={
           "tip": "靠海日曬強記得補水戴帽；逛到 11:35 往出口走並先開 Grab／Bolt 叫車，出門口剛好接上。",
           "extra": [],
           "modes": [],
-          "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Sanctuary+of+Truth+Pattaya&hl=zh-TW",
-          "place": "Sanctuary of Truth Pattaya",
-          "mode": null
+          "status": "建議安排"
         },
         {
           "id": "d4-3",
@@ -603,9 +614,10 @@ window.TRAVEL={
             "Bolt"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Lan+Pho+Na+Kluea+Market&hl=zh-TW",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Sanctuary+of+Truth+Pattaya&destination=Lan+Pho+Na+Kluea+Market&travelmode=driving&hl=zh-TW",
           "place": "Lan Pho Na Kluea Market",
-          "mode": null
+          "mode": "driving",
+          "mapLabel": "真理寺 → 納庫阿海鮮市場（叫車）"
         },
         {
           "id": "d4-4",
@@ -614,10 +626,7 @@ window.TRAVEL={
           "detail": "先確認海鮮重量、單價及代客料理費。",
           "extra": [],
           "modes": [],
-          "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Lan+Pho+Na+Kluea+Market&hl=zh-TW",
-          "place": "Lan Pho Na Kluea Market",
-          "mode": null
+          "status": "建議安排"
         },
         {
           "id": "d4-5",
@@ -630,9 +639,10 @@ window.TRAVEL={
             "Bolt"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Grande+Centre+Point+Pattaya&hl=zh-TW",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Lan+Pho+Na+Kluea+Market&destination=Grande+Centre+Point+Pattaya&travelmode=driving&hl=zh-TW",
           "place": "Grande Centre Point Pattaya",
-          "mode": null
+          "mode": "driving",
+          "mapLabel": "海鮮市場 → 回芭達雅飯店（叫車）"
         },
         {
           "id": "d4-6",
@@ -641,10 +651,7 @@ window.TRAVEL={
           "detail": "泳池放鬆，預留更衣時間。",
           "extra": [],
           "modes": [],
-          "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Grande+Centre+Point+Pattaya&hl=zh-TW",
-          "place": "Grande Centre Point Pattaya",
-          "mode": null
+          "status": "建議安排"
         },
         {
           "id": "d4-7",
@@ -656,9 +663,10 @@ window.TRAVEL={
             "步行"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Big+C+Central+Marina+Pattaya&travelmode=walking&hl=zh-TW",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Grande+Centre+Point+Pattaya&destination=Big+C+Extra+Central+Marina+Pattaya&travelmode=walking&hl=zh-TW",
           "place": "Big C Central Marina Pattaya",
-          "mode": "walking"
+          "mode": "walking",
+          "mapLabel": "飯店 → Big C Central Marina（步行）"
         },
         {
           "id": "d4-8",
@@ -670,10 +678,7 @@ window.TRAVEL={
             "帶購物袋與採買清單，留意行李剩餘重量；買完先回飯店放東西。"
           ],
           "modes": [],
-          "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Big+C+Central+Marina+Pattaya&travelmode=walking&hl=zh-TW",
-          "place": "Big C Central Marina Pattaya",
-          "mode": "walking"
+          "status": "建議安排"
         },
         {
           "id": "d4-9",
@@ -685,9 +690,10 @@ window.TRAVEL={
             "步行"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Grande+Centre+Point+Pattaya&travelmode=walking&hl=zh-TW",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Big+C+Extra+Central+Marina+Pattaya&destination=Grande+Centre+Point+Pattaya&travelmode=walking&hl=zh-TW",
           "place": "Grande Centre Point Pattaya",
-          "mode": "walking"
+          "mode": "walking",
+          "mapLabel": "Big C → 回芭達雅飯店（步行）"
         },
         {
           "id": "d4-10",
@@ -696,10 +702,7 @@ window.TRAVEL={
           "detail": "順便確認 Let’s Relax 店面位置。",
           "extra": [],
           "modes": [],
-          "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Terminal+21+Pattaya&travelmode=walking&hl=zh-TW",
-          "place": "Terminal 21 Pattaya",
-          "mode": "walking"
+          "status": "建議安排"
         },
         {
           "id": "d4-11",
@@ -711,9 +714,10 @@ window.TRAVEL={
             "步行"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Runway+Street+Food+Pattaya&travelmode=walking&hl=zh-TW",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Grande+Centre+Point+Pattaya&destination=Runway+Street+Food+Pattaya&travelmode=walking&hl=zh-TW",
           "place": "Runway Street Food Pattaya",
-          "mode": "walking"
+          "mode": "walking",
+          "mapLabel": "飯店 → 飛機夜市 Runway（步行）"
         },
         {
           "id": "d4-12",
@@ -722,10 +726,7 @@ window.TRAVEL={
           "detail": "早點吃、避免過飽；距 20:00 按摩留約 1.5 小時。",
           "extra": [],
           "modes": [],
-          "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Runway+Street+Food+Pattaya&travelmode=walking&hl=zh-TW",
-          "place": "Runway Street Food Pattaya",
-          "mode": "walking"
+          "status": "建議安排"
         },
         {
           "id": "d4-13",
@@ -735,10 +736,7 @@ window.TRAVEL={
           "tip": "18:30 前吃完晚餐、七分飽最舒服；19:15 準時離開夜市走回 Terminal 21，剛好 19:45 前到 Let's Relax 報到。",
           "extra": [],
           "modes": [],
-          "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Runway+Street+Food+Pattaya&travelmode=walking&hl=zh-TW",
-          "place": "Runway Street Food Pattaya",
-          "mode": "walking"
+          "status": "建議安排"
         },
         {
           "id": "d4-14",
@@ -750,9 +748,10 @@ window.TRAVEL={
             "步行"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Let%27s+Relax+Spa+Terminal+21+Pattaya&travelmode=walking&hl=zh-TW",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Runway+Street+Food+Pattaya&destination=Let%27s+Relax+Spa+Terminal+21+Pattaya&travelmode=walking&hl=zh-TW",
           "place": "Let's Relax Spa Terminal 21 Pattaya",
-          "mode": "walking"
+          "mode": "walking",
+          "mapLabel": "飛機夜市 → T21 按摩報到（步行）"
         },
         {
           "id": "d4-15",
@@ -764,9 +763,6 @@ window.TRAVEL={
           ],
           "modes": [],
           "status": "已預約",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Let%27s+Relax+Spa+Terminal+21+Pattaya&travelmode=walking&hl=zh-TW",
-          "place": "Let's Relax Spa Terminal 21 Pattaya",
-          "mode": "walking",
           "critical": "已預約 20:00｜19:45 前報到"
         },
         {
@@ -777,10 +773,7 @@ window.TRAVEL={
           "critical": "🎫 確認明日 12/9 LV 免費展覽 QR Code（建議前幾天先約）",
           "extra": [],
           "modes": [],
-          "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Grande+Centre+Point+Pattaya&travelmode=walking&hl=zh-TW",
-          "place": "Grande Centre Point Pattaya",
-          "mode": "walking"
+          "status": "建議安排"
         }
       ],
       "bring": [
@@ -841,9 +834,10 @@ window.TRAVEL={
             "包車"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Hotel+Tranz+Bangkok&hl=zh-TW",
-          "place": "Hotel Tranz",
-          "mode": null
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Grande+Centre+Point+Pattaya&destination=Hotel+Tranz+Bangkok&travelmode=driving&hl=zh-TW",
+          "place": "Hotel Tranz Bangkok",
+          "mode": "driving",
+          "mapLabel": "芭達雅飯店 → Hotel Tranz（包車路線）"
         },
         {
           "id": "d5-3",
@@ -852,10 +846,7 @@ window.TRAVEL={
           "detail": "稍作休息後輕裝出門。",
           "extra": [],
           "modes": [],
-          "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Hotel+Tranz+Bangkok&hl=zh-TW",
-          "place": "Hotel Tranz",
-          "mode": null
+          "status": "建議安排"
         },
         {
           "id": "d5-4",
@@ -868,9 +859,10 @@ window.TRAVEL={
             "步行"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Chit+Lom+BTS+Station&travelmode=transit&hl=zh-TW",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Hotel+Tranz+Bangkok&destination=Chit+Lom+BTS+Station&travelmode=transit&hl=zh-TW",
           "place": "Chit Lom BTS Station",
-          "mode": "transit"
+          "mode": "transit",
+          "mapLabel": "飯店 → BTS 奇隆站（BTS 3 站）"
         },
         {
           "id": "d5-5",
@@ -880,9 +872,10 @@ window.TRAVEL={
           "extra": [],
           "modes": [],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Erawan+Shrine+Bangkok&travelmode=walking&hl=zh-TW",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Chit+Lom+BTS+Station&destination=Erawan+Shrine+Bangkok&travelmode=walking&hl=zh-TW",
           "place": "Erawan Shrine Bangkok",
-          "mode": "walking"
+          "mode": "walking",
+          "mapLabel": "奇隆站 → 四面佛（空橋步行）"
         },
         {
           "id": "d5-6",
@@ -892,9 +885,10 @@ window.TRAVEL={
           "extra": [],
           "modes": [],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=CentralWorld+Bangkok&travelmode=walking&hl=zh-TW",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Erawan+Shrine+Bangkok&destination=CentralWorld+Bangkok&travelmode=walking&hl=zh-TW",
           "place": "CentralWorld Bangkok",
-          "mode": "walking"
+          "mode": "walking",
+          "mapLabel": "四面佛 → CentralWorld（空橋步行）"
         },
         {
           "id": "d5-7",
@@ -906,9 +900,10 @@ window.TRAVEL={
             "步行"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Siam+Paragon&travelmode=walking&hl=zh-TW",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=CentralWorld+Bangkok&destination=Siam+Paragon&travelmode=walking&hl=zh-TW",
           "place": "Siam Paragon",
-          "mode": "walking"
+          "mode": "walking",
+          "mapLabel": "CentralWorld → Siam Paragon（空橋）"
         },
         {
           "id": "d5-8",
@@ -917,10 +912,7 @@ window.TRAVEL={
           "detail": "逛街、拍照。",
           "extra": [],
           "modes": [],
-          "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Siam+Paragon&travelmode=walking&hl=zh-TW",
-          "place": "Siam Paragon",
-          "mode": "walking"
+          "status": "建議安排"
         },
         {
           "id": "d5-9",
@@ -933,9 +925,10 @@ window.TRAVEL={
             "步行"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Siam+Discovery&travelmode=walking&hl=zh-TW",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Siam+Paragon&destination=Siam+Discovery&travelmode=walking&hl=zh-TW",
           "place": "Siam Discovery",
-          "mode": "walking"
+          "mode": "walking",
+          "mapLabel": "Paragon → Center／Discovery（步行）"
         },
         {
           "id": "d5-10",
@@ -966,9 +959,10 @@ window.TRAVEL={
             "步行"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Hotel+Tranz&travelmode=transit&hl=zh-TW",
-          "place": "Hotel Tranz",
-          "mode": "transit"
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Siam+BTS+Station+Bangkok&destination=Hotel+Tranz+Bangkok&travelmode=transit&hl=zh-TW",
+          "place": "Hotel Tranz Bangkok",
+          "mode": "transit",
+          "mapLabel": "Siam 站 → 回 Hotel Tranz（BTS 2 站）"
         },
         {
           "id": "d5-13",
@@ -1045,10 +1039,7 @@ window.TRAVEL={
           "tip": "若選 11:30 退房，按摩組或想多休息的家人可回房沖澡整理；務必於 12:00 前完成退房。",
           "extra": [],
           "modes": [],
-          "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Hotel+Tranz+Bangkok&hl=zh-TW",
-          "place": "Hotel Tranz",
-          "mode": null
+          "status": "建議安排"
         },
         {
           "id": "d6-2",
@@ -1059,7 +1050,11 @@ window.TRAVEL={
           "modes": [
             "步行"
           ],
-          "status": "待確認"
+          "status": "待確認",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Hotel+Tranz+Bangkok&destination=Platinum+Fashion+Mall+Bangkok&travelmode=walking&hl=zh-TW",
+          "mapLabel": "飯店 → 水門／白金商場（步行）",
+          "place": "Platinum Fashion Mall Bangkok",
+          "mode": "walking"
         },
         {
           "id": "d6-3",
@@ -1089,7 +1084,11 @@ window.TRAVEL={
           "detail": "紅大哥水門雞飯、廣興海南雞飯、白金商場美食街擇一，事先分享餐廳地圖。",
           "extra": [],
           "modes": [],
-          "status": "建議安排"
+          "status": "建議安排",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Platinum+Fashion+Mall+Bangkok&destination=Go-Ang+Pratunam+Chicken+Rice+Bangkok&travelmode=walking&hl=zh-TW",
+          "mapLabel": "白金商場 → 紅大哥水門雞飯（步行）",
+          "place": "Go-Ang Pratunam Chicken Rice Bangkok",
+          "mode": "walking"
         },
         {
           "id": "d6-6",
@@ -1101,9 +1100,10 @@ window.TRAVEL={
             "步行"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Hotel+Tranz&travelmode=walking&hl=zh-TW",
-          "place": "Hotel Tranz",
-          "mode": "walking"
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Go-Ang+Pratunam+Chicken+Rice+Bangkok&destination=Hotel+Tranz+Bangkok&travelmode=walking&hl=zh-TW",
+          "place": "Hotel Tranz Bangkok",
+          "mode": "walking",
+          "mapLabel": "水門雞飯 → 回 Hotel Tranz（步行）"
         },
         {
           "id": "d6-7",
@@ -1113,10 +1113,7 @@ window.TRAVEL={
           "tip": "把液體、藥妝與伴手禮全部收進託運箱，最晚 13:15 準時離開飯店往機場快線走。",
           "extra": [],
           "modes": [],
-          "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Hotel+Tranz+Bangkok&hl=zh-TW",
-          "place": "Hotel Tranz",
-          "mode": null
+          "status": "建議安排"
         },
         {
           "id": "d6-8",
@@ -1130,9 +1127,10 @@ window.TRAVEL={
             "ARL"
           ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Airport+Rail+Link+Phaya+Thai&travelmode=walking&hl=zh-TW",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Hotel+Tranz+Bangkok&destination=Airport+Rail+Link+Phaya+Thai&travelmode=walking&hl=zh-TW",
           "place": "Airport Rail Link Phaya Thai",
-          "mode": "walking"
+          "mode": "walking",
+          "mapLabel": "飯店 → ARL Phaya Thai 站（步行）"
         },
         {
           "id": "d6-9",
@@ -1140,11 +1138,14 @@ window.TRAVEL={
           "name": "機場快線直達 BKK",
           "detail": "Phaya Thai A8 → Suvarnabhumi A1，7 站、不轉車；約 26～30 分鐘，實際發車依班次。",
           "extra": [],
-          "modes": [],
+          "modes": [
+            "ARL"
+          ],
           "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Suvarnabhumi+Airport&travelmode=transit&hl=zh-TW",
+          "map": "https://www.google.com/maps/dir/?api=1&origin=Airport+Rail+Link+Phaya+Thai&destination=Suvarnabhumi+Airport&travelmode=transit&hl=zh-TW",
           "place": "Suvarnabhumi Airport",
-          "mode": "transit"
+          "mode": "transit",
+          "mapLabel": "Phaya Thai → BKK 機場（ARL 直達）"
         },
         {
           "id": "d6-10",
@@ -1153,10 +1154,7 @@ window.TRAVEL={
           "detail": "由機場地下層搭電梯至 4 樓 Departures。",
           "extra": [],
           "modes": [],
-          "status": "建議安排",
-          "map": "https://www.google.com/maps/dir/?api=1&destination=Suvarnabhumi+Airport&hl=zh-TW",
-          "place": "Suvarnabhumi Airport",
-          "mode": null
+          "status": "建議安排"
         },
         {
           "id": "d6-11",
