@@ -1365,5 +1365,29 @@ h3 { font-size: 19px; line-height: 1.5; margin-bottom: 8px; }
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; }
 }
-.rail-map-link {display:inline-flex;align-items:center;gap:12px;width:auto;padding:8px 16px 8px 10px}
+.rail-map-link {display:inline-flex;align-items:center;gap:12px;width:auto;padding:8px 16px 8px 10px;text-align:left}
 .rail-map-link img {border-radius:6px;background:#fff;flex-shrink:0}
+.rail-map-text {display:flex;flex-direction:column;gap:2px;line-height:1.25}
+.rail-map-text strong {font-size:15.5px;font-weight:750}
+.rail-map-text small {font-size:12px;font-weight:500;opacity:.92}
+.weather-tap-hint {margin:10px 0 8px;font-size:12.5px;color:var(--muted)}
+.weather-day {cursor:pointer;transition:border-color .15s ease,transform .12s ease,background .15s ease}
+.weather-day.active {background:#e0f2f7;border-color:#155f72;box-shadow:0 0 0 1.5px #155f72}
+.weather-detail-box {margin-top:10px;padding:10px 12px;background:#f8fbfc;border:1px solid #cde2ea;border-radius:12px}
+.wd-detail-head {display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;font-size:13.5px;color:var(--ink)}
+.wd-detail-head small {font-size:11.5px;color:var(--muted)}
+.weather-slots {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.weather-slot {padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:#fff;display:flex;flex-direction:column;gap:4px}
+.weather-slot.rain-low {background:#f2faf6;border-color:#c6e7d4}
+.weather-slot.rain-mid {background:#fefce8;border-color:#f3d88a}
+.weather-slot.rain-high {background:#fef2f2;border-color:#f5bcbc}
+.ws-head {display:flex;align-items:center;justify-content:space-between;font-size:13px;color:var(--ink)}
+.ws-head small {font-size:11px;color:var(--muted)}
+.ws-main {display:flex;align-items:center;gap:6px;font-size:14.5px;font-weight:750;color:var(--ink)}
+.ws-rain {font-size:12px;font-weight:650;color:#285d47}
+.weather-slot.rain-mid .ws-rain {color:#8a5a00}
+.weather-slot.rain-high .ws-rain {color:#b91c1c}
+.weather-slot-empty {margin-top:10px;font-size:12.5px;color:var(--muted);text-align:center}
+@media (max-width:700px) {
+  .weather-slots {grid-template-columns:1fr}
+}

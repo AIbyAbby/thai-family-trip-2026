@@ -4,7 +4,7 @@ const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 }[c]));
 
-const CACHE_NAME = 'thai-travel-v2-20261203-18';
+const CACHE_NAME = 'thai-travel-v2-20261203-19';
 const CHECK_KEY = 'thai-trip-2026-v2-checks';
 const LEDGER_KEY = 'thai-trip-2026-v2-ledger';
 const RATE_KEY = 'thai-trip-2026-v2-rate';
@@ -20,6 +20,7 @@ let currentRate = 0.95;
 let rateSourceText = '離線參考匯率：1 THB ≈ 0.95 TWD';
 let weatherCity = 'bkk';
 let weatherCache = {};
+let weatherSelectedDate = '';
 let storageOK = true;
 let lastDay = 'd1';
 let ledgerFilter = 'all';
@@ -302,6 +303,46 @@ function wmoInfo(code) {
   return { icon: '🌤️', text: '晴時多雲' };
 }
 
+function weatherSlotHTML(rec, isoDate) {
+  const hourly = rec.hourly;
+  if (!hourly || !Array.isArray(hourly.time)) {
+    return '<div class="weather-slot-empty">正在載入早／中／晚降雨預報…</div>';
+  }
+  const periods = [
+    { label: '🌅 早上', range: '06–11', start: 6, end: 11 },
+    { label: '☀️ 中午', range: '12–17', start: 12, end: 17 },
+    { label: '🌙 晚上', range: '18–23', start: 18, end: 23 }
+  ];
+  const dt = new Date(`${isoDate}T12:00:00+07:00`);
+  const wk = ['日', '一', '二', '三', '四', '五', '六'];
+  const titleDate = `${dt.getMonth() + 1}/${dt.getDate()}（${wk[dt.getDay()]}）`;
+
+  const cards = periods.map((p) => {
+    const temps = [];
+    const rains = [];
+    const codes = [];
+    hourly.time.forEach((t, idx) => {
+      if (!t.startsWith(isoDate + 'T')) return;
+      const h = parseInt(t.slice(11, 13), 10);
+      if (h >= p.start && h <= p.end) {
+        if (hourly.temperature_2m?.[idx] != null) temps.push(hourly.temperature_2m[idx]);
+        if (hourly.precipitation_probability?.[idx] != null) rains.push(hourly.precipitation_probability[idx]);
+        if (hourly.weather_code?.[idx] != null) codes.push(hourly.weather_code[idx]);
+      }
+    });
+    const maxRain = rains.length ? Math.round(Math.max(...rains)) : 0;
+    const minT = temps.length ? Math.round(Math.min(...temps)) : '--';
+    const maxT = temps.length ? Math.round(Math.max(...temps)) : '--';
+    const worstCode = codes.length ? Math.max(...codes) : 0;
+    const wi = wmoInfo(worstCode);
+    const rainClass = maxRain >= 50 ? 'rain-high' : maxRain >= 20 ? 'rain-mid' : 'rain-low';
+    const rainVerdict = maxRain >= 50 ? '容易下雨・必帶傘' : maxRain >= 20 ? '偶有陣雨・備折疊傘' : '不太會下雨';
+    return `<div class="weather-slot ${rainClass}"><div class="ws-head"><strong>${p.label}</strong><small>${p.range}</small></div><div class="ws-main"><span aria-hidden="true">${wi.icon}</span><span>${minT}°～${maxT}°C</span></div><div class="ws-rain">💧 ${maxRain}% · ${rainVerdict}</div></div>`;
+  }).join('');
+
+  return `<div class="weather-detail-box"><div class="wd-detail-head"><strong>📅 ${titleDate} 早・中・晚會不會下雨</strong><small>點上方其他日期可切換</small></div><div class="weather-slots">${cards}</div></div>`;
+}
+
 function weatherBodyHTML(cityKey) {
   const rec = weatherCache[cityKey];
   if (!rec || !rec.current || !rec.daily) {
@@ -315,8 +356,12 @@ function weatherBodyHTML(cityKey) {
   const todayRain = Math.round(daily.precipitation_probability_max?.[0] ?? 0);
   const wk = ['日', '一', '二', '三', '四', '五', '六'];
   const tripDates = new Set(T.days.map((d) => d.date));
+  const dates = (daily.time || []).slice(0, 6);
+  if (!weatherSelectedDate || !dates.includes(weatherSelectedDate)) {
+    weatherSelectedDate = dates[0] || '';
+  }
 
-  const daysHTML = (daily.time || []).slice(0, 6).map((iso, i) => {
+  const daysHTML = dates.map((iso, i) => {
     const dt = new Date(`${iso}T12:00:00+07:00`);
     const md = `${dt.getMonth() + 1}/${dt.getDate()}`;
     const wd = wk[dt.getDay()];
@@ -325,14 +370,17 @@ function weatherBodyHTML(cityKey) {
     const lo = Math.round(daily.temperature_2m_min?.[i] ?? 0);
     const rain = Math.round(daily.precipitation_probability_max?.[i] ?? 0);
     const isTrip = tripDates.has(iso);
-    return `<div class="weather-day ${isTrip ? 'trip-day' : ''}"><span class="wd-date">${md} <small>(${wd})</small></span><span class="wd-ico" aria-hidden="true">${di.icon}</span><span class="wd-temp">${hi}° <small>/ ${lo}°</small></span><span class="wd-rain">💧${rain}%</span></div>`;
+    const isSel = iso === weatherSelectedDate;
+    return `<button type="button" class="weather-day ${isTrip ? 'trip-day' : ''} ${isSel ? 'active' : ''}" data-weather-day="${iso}" aria-pressed="${isSel}"><span class="wd-date">${md} <small>(${wd})</small></span><span class="wd-ico" aria-hidden="true">${di.icon}</span><span class="wd-temp">${hi}° <small>/ ${lo}°</small></span><span class="wd-rain">💧${rain}%</span></button>`;
   }).join('');
+
+  const slotHTML = weatherSelectedDate ? weatherSlotHTML(rec, weatherSelectedDate) : '';
 
   const advice = todayRain >= 50
     ? '☂️ 今日降雨機率偏高，建議隨身攜帶折疊傘與防滑好走的鞋。'
     : '🕶️ 戶外炎熱防曬不可少，捷運與百貨冷氣強，建議帶件輕薄外套。';
 
-  return `<div class="weather-now"><div class="weather-main"><span class="weather-ico" aria-hidden="true">${info.icon}</span><div><div class="weather-temp">${Math.round(cur.temperature_2m)}°C</div><div class="weather-desc">${esc(WEATHER_CITIES[cityKey].full)} · ${info.text}</div></div></div><div class="weather-stats"><span>體感 ${Math.round(cur.apparent_temperature)}°C</span><span>今日 ${todayMin}°～${todayMax}°C</span><span>降雨 ${todayRain}%</span><span>濕度 ${Math.round(cur.relative_humidity_2m)}%</span></div></div><div class="weather-days">${daysHTML}</div><div class="weather-foot"><span>${advice}</span><small>更新：${esc(rec.updatedAt || '剛剛')}（泰國即時預報）</small></div>`;
+  return `<div class="weather-now"><div class="weather-main"><span class="weather-ico" aria-hidden="true">${info.icon}</span><div><div class="weather-temp">${Math.round(cur.temperature_2m)}°C</div><div class="weather-desc">${esc(WEATHER_CITIES[cityKey].full)} · ${info.text}</div></div></div><div class="weather-stats"><span>體感 ${Math.round(cur.apparent_temperature)}°C</span><span>今日 ${todayMin}°～${todayMax}°C</span><span>降雨 ${todayRain}%</span><span>濕度 ${Math.round(cur.relative_humidity_2m)}%</span></div></div><p class="weather-tap-hint">👇 點下方任一天，查看<strong>早上／中午／晚上</strong>會不會下雨</p><div class="weather-days">${daysHTML}</div>${slotHTML}<div class="weather-foot"><span>${advice}</span><small>更新：${esc(rec.updatedAt || '剛剛')}（泰國即時預報）</small></div>`;
 }
 
 function weatherWidgetHTML() {
@@ -516,7 +564,7 @@ async function fetchWeather(cityKey = weatherCity, silent = true) {
     body.innerHTML = '<div class="weather-loading">正在更新最新天氣預報...</div>';
   }
   try {
-    const url = `https://api.open-meteo.com/v1/forecast?latitude=${c.lat}&longitude=${c.lon}&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FBangkok&forecast_days=6`;
+    const url = `https://api.open-meteo.com/v1/forecast?latitude=${c.lat}&longitude=${c.lon}&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code&hourly=temperature_2m,precipitation_probability,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FBangkok&forecast_days=6`;
     const res = await fetch(url);
     if (res.ok) {
       const data = await res.json();
@@ -527,6 +575,7 @@ async function fetchWeather(cityKey = weatherCity, silent = true) {
         weatherCache[cityKey] = {
           current: data.current,
           daily: data.daily,
+          hourly: data.hourly || null,
           updatedAt: `${now.getMonth() + 1}/${now.getDate()} ${hh}:${mm}`
         };
         try { localStorage.setItem(WEATHER_KEY, JSON.stringify(weatherCache)); } catch {}
@@ -786,14 +835,22 @@ document.addEventListener('click', async (e) => {
     return;
   }
 
-  // 天氣城市切換與更新
+  // 天氣城市切換、點日期看早中晚與更新
+  const wDay = e.target.closest('[data-weather-day]');
+  if (wDay) {
+    weatherSelectedDate = wDay.dataset.weatherDay;
+    const wb = $('#weather-body');
+    if (wb) wb.innerHTML = weatherBodyHTML(weatherCity);
+    if (!weatherCache[weatherCity]?.hourly) fetchWeather(weatherCity, true);
+    return;
+  }
   const wTab = e.target.closest('[data-weather-city]');
   if (wTab) {
     weatherCity = wTab.dataset.weatherCity;
     document.querySelectorAll('.w-tab').forEach((b) => b.classList.toggle('active', b === wTab));
     const wb = $('#weather-body');
     if (wb) wb.innerHTML = weatherBodyHTML(weatherCity);
-    if (!weatherCache[weatherCity]) fetchWeather(weatherCity, true);
+    if (!weatherCache[weatherCity]?.hourly) fetchWeather(weatherCity, true);
     return;
   }
   if (e.target.closest('#btn-refresh-weather')) {
