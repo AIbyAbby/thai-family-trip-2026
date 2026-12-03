@@ -93,7 +93,7 @@ window.TRAVEL={
           "id": "d1-6",
           "time": "14:20～15:50",
           "name": "ARL＋BTS 前往飯店",
-          "detail": "ARL Suvarnabhumi (A1) → 終點站 Phaya Thai (A8)，7 站約 26～30 分鐘（45 銖，刷感應卡或現金買代幣）；站內空橋轉乘 BTS Phaya Thai (N2) 往 Kheha 方向，搭 6 站到 Nana (E3) 或 7 站到 Asok (E4)（約 12～15 分鐘，刷剛領的兔子卡 35 銖）。出站步行約 5～7 分鐘至素坤逸 10 巷口，再步行或叫飯店免費嘟嘟車入巷。",
+          "detail": "ARL 素萬那普站（Suvarnabhumi，A1）→ 終點站披耶泰站（Phaya Thai，A8），7 站約 26～30 分鐘（45 銖，刷感應卡或現金買代幣）；站內空橋轉乘 BTS 披耶泰站（Phaya Thai，N2）往 Kheha 方向，搭 6 站到那那站（Nana，E3）或 7 站到阿索克站（Asok，E4）（約 12～15 分鐘，刷剛領的兔子卡 35 銖）。出站步行約 5～7 分鐘至素坤逸 10 巷口，再步行或叫飯店免費嘟嘟車入巷。",
           "extra": [],
           "modes": [
             "ARL",
@@ -110,7 +110,7 @@ window.TRAVEL={
           "id": "d1-7",
           "time": "15:50～16:30",
           "name": "入住、休息",
-          "detail": "出示護照與訂房憑證辦理入住；順便向櫃檯確認飯店接駁車到巷口／BTS Asok 的時間與上車位置。",
+          "detail": "出示護照與訂房憑證辦理入住；順便向櫃檯確認飯店接駁車到巷口／BTS 阿索克站（Asok，E4）的時間與上車位置。",
           "extra": [],
           "modes": [],
           "status": "建議安排"
@@ -119,7 +119,7 @@ window.TRAVEL={
           "id": "d1-8",
           "time": "16:30～17:30",
           "name": "前往美食一條街",
-          "detail": "BTS Asok 往 Khu Khot，4 站到 Siam；轉 Silom 線往 National Stadium，1 站；下車步行約 15～25 分鐘。",
+          "detail": "BTS 阿索克站（Asok，E4）往 Khu Khot，4 站到暹羅站（Siam，CEN）；轉深綠線（Silom 線）往國立體育館站（National Stadium，W1），1 站；下車步行約 15～25 分鐘。",
           "extra": [],
           "modes": [
             "BTS",
@@ -145,7 +145,7 @@ window.TRAVEL={
           "id": "d1-10",
           "time": "19:00～20:00",
           "name": "返回飯店",
-          "detail": "步行回 National Stadium，往 Bang Wa 1 站至 Siam；轉往 Kheha，4 站到 Asok，再回飯店。",
+          "detail": "步行回 BTS 國立體育館站（National Stadium，W1），往 Bang Wa 1 站至暹羅站（Siam，CEN）；轉往 Kheha，4 站到阿索克站（Asok，E4），再回飯店。",
           "extra": [],
           "modes": [
             "BTS",
@@ -206,7 +206,7 @@ window.TRAVEL={
           "id": "d2-1",
           "time": "08:30～09:30",
           "name": "前往恰圖恰",
-          "detail": "請飯店安排接駁至巷口，再步行到 MRT Sukhumvit；搭下一站為 Phetchaburi 的方向，至 Kamphaeng Phet BL12，2 號出口。",
+          "detail": "請飯店安排接駁至巷口，再步行到 MRT 蘇坤蔚站（Sukhumvit，BL22）；搭下一站為碧武里站（Phetchaburi，BL21）的方向，至甘帕安碧站（Kamphaeng Phet，BL12）2 號出口。",
           "extra": [],
           "modes": [
             "MRT",
@@ -216,14 +216,14 @@ window.TRAVEL={
           "map": "https://www.google.com/maps/dir/?api=1&origin=Centre+Point+Hotel+Sukhumvit+10&destination=Kamphaeng+Phet+MRT+Station&travelmode=transit&hl=zh-TW",
           "place": "Kamphaeng Phet MRT Station",
           "mode": "transit",
-          "mapLabel": "飯店 → 恰圖恰 MRT 2 號口（MRT）"
+          "mapLabel": "飯店 → 甘帕安碧站 BL12・2 號口（MRT）"
         },
         {
           "id": "d2-2",
           "time": "09:30～12:30",
           "name": "恰圖恰週末市場",
           "detail": "自由逛街，預先儲存午餐餐廳地圖。",
-          "tip": "逛到 12:15～12:25 左右收尾，剛好從 Gate 3 出來，步行約 5 分鐘就是 BTS Mo Chit 站。",
+          "tip": "逛到 12:15～12:25 左右收尾，剛好從 Gate 3 出來，步行約 5 分鐘就是 BTS 蒙奇站（Mo Chit，N8）。",
           "extra": [],
           "modes": [
             "步行"
@@ -238,7 +238,7 @@ window.TRAVEL={
           "id": "d2-3",
           "time": "12:30～13:00",
           "name": "前往 Lay Lao 午餐",
-          "detail": "從恰圖恰 Gate 3 步行約 5 分鐘至 BTS Mo Chit 站（N8），搭往 Kheha 方向 2 站至 BTS Ari 站（N5），走 3 號出口進 Soi Ari 步行約 5 分鐘即達 Lay Lao。",
+          "detail": "從恰圖恰 Gate 3 步行約 5 分鐘至 BTS 蒙奇站（Mo Chit，N8），搭往 Kheha 方向 2 站至 BTS 阿黎站（Ari，N5），走 3 號出口進 Soi Ari 步行約 5 分鐘即達 Lay Lao。",
           "extra": [],
           "modes": [
             "BTS",
@@ -254,7 +254,7 @@ window.TRAVEL={
           "id": "d2-4",
           "time": "13:00～14:15",
           "name": "Lay Lao 午餐 已預訂",
-          "detail": "大家一起用餐；從恰圖恰 Gate 3 步行至 BTS Mo Chit 站搭 2 站到 BTS Ari 站 3 號出口，步行約 5 分鐘即達。",
+          "detail": "大家一起用餐；從恰圖恰 Gate 3 步行至 BTS 蒙奇站（Mo Chit，N8）搭 2 站到 BTS 阿黎站（Ari，N5）3 號出口，步行約 5 分鐘即達。",
           "extra": [],
           "modes": [],
           "status": "已預約",
@@ -267,7 +267,7 @@ window.TRAVEL={
           "id": "d2-5",
           "time": "14:15～15:45",
           "name": "前往鄭王廟",
-          "detail": "BTS Ari（5 站）→ Siam 對面轉深綠線（6 站）→ Saphan Taksin 2 號口 → 中央碼頭搭藍旗船（30 銖現金，說 Wat Arun）往北直達鄭王廟。",
+          "detail": "BTS 阿黎站（Ari，N5，5 站）→ 暹羅站（Siam，CEN）對面轉深綠線（6 站）→ 沙潘塔克辛站（Saphan Taksin，S6）2 號口 → 中央碼頭搭藍旗船（30 銖現金，說 Wat Arun）往北直達鄭王廟。",
           "extra": [
             "方案 B｜Grab／Bolt 直達（約 25～40 分，約 200～280 泰銖）：直接在 Lay Lao 門口上車，目的地設 Wat Arun Ratchawararam；若當下叫車顯示塞車逾 50 分改搭方案 A。"
           ],
@@ -354,7 +354,7 @@ window.TRAVEL={
           "id": "d2-11",
           "time": "22:15 以後",
           "name": "返回曼谷飯店",
-          "detail": "若回 ICONSIAM：Gold Line Charoen Nakhon → Krung Thon Buri；轉 BTS 往 National Stadium 至 Siam，再轉往 Kheha 至 Asok。含步行轉乘估 65～95 分鐘；確認各段末班車，銜接不及改 Grab 汽車。",
+          "detail": "若回 ICONSIAM：Gold Line 乍能那空站（Charoen Nakhon，G2）→ 吞武里站（Krung Thon Buri，G1／S7）；轉 BTS 往國立體育館方向至暹羅站（Siam，CEN），再轉往 Kheha 至阿索克站（Asok，E4）。含步行轉乘估 65～95 分鐘；確認各段末班車，銜接不及改 Grab 汽車。",
           "tip": "下船已晚且走了一整天，4 人直接叫 Grab／Bolt 回飯店最省體力，不用再轉乘三次捷運。",
           "extra": [],
           "modes": [
@@ -852,7 +852,7 @@ window.TRAVEL={
           "id": "d5-4",
           "time": "15:00～15:30",
           "name": "前往奇隆站",
-          "detail": "BTS Phaya Thai 往 Kheha，3 站到 Chit Lom，再步行四面佛。",
+          "detail": "BTS 披耶泰站（Phaya Thai，N2）往 Kheha，3 站到奇隆站（Chit Lom，E1），再步行四面佛。",
           "extra": [],
           "modes": [
             "BTS",
@@ -868,7 +868,7 @@ window.TRAVEL={
           "id": "d5-5",
           "time": "15:30～16:00",
           "name": "四面佛參拜／LV 展覽（免費須預約）",
-          "detail": "奇隆站空橋直達 Gaysorn Amarin（LV The Place 展覽開到 20:00，免費建議官網先預約）與路口四面佛；若 12／5 已拜過四面佛可直接看展或往 CentralWorld。",
+          "detail": "奇隆站（Chit Lom，E1）空橋直達 Gaysorn Amarin（LV The Place 展覽開到 20:00，免費建議官網先預約）與路口四面佛；若 12／5 已拜過四面佛可直接看展或往 CentralWorld。",
           "extra": [],
           "modes": [],
           "status": "建議安排",
@@ -952,7 +952,7 @@ window.TRAVEL={
           "id": "d5-12",
           "time": "20:00～20:45",
           "name": "返回 Hotel Tranz",
-          "detail": "BTS Siam 往 Khu Khot，2 站到 Phaya Thai，再步行回飯店。",
+          "detail": "BTS 暹羅站（Siam，CEN）往 Khu Khot，2 站到披耶泰站（Phaya Thai，N2），再步行回飯店。",
           "extra": [],
           "modes": [
             "BTS",
@@ -992,11 +992,11 @@ window.TRAVEL={
         ],
         [
           "17:45～19:00",
-          "BTS Siam 往 Bang Wa，2 站到 Sala Daeng；步行轉 MRT Si Lom，往 Lak Song，5 站到 Sanam Chai。"
+          "BTS 暹羅站（Siam，CEN）往 Bang Wa，2 站到莎拉當站（Sala Daeng，S2）；步行轉 MRT 席隆站（Si Lom，BL26），往 Lak Song，5 站到沙南猜站（Sanam Chai，BL31）。"
         ],
         [
           "19:00～19:50",
-          "MRT Sanam Chai 1 號出口 → 經暹羅博物館步行 8～10 分至那伽拉披隆公園（Nagaraphirom Park）／Tha Tien 碼頭河岸，免費、免過河、正對鄭王廟無遮蔽。"
+          "MRT 沙南猜站（Sanam Chai，BL31）1 號出口 → 經暹羅博物館步行 8～10 分至那伽拉披隆公園（Nagaraphirom Park）／Tha Tien 碼頭河岸，免費、免過河、正對鄭王廟無遮蔽。"
         ],
         [
           "19:50 起",
@@ -1004,7 +1004,7 @@ window.TRAVEL={
         ],
         [
           "表演後",
-          "MRT Sanam Chai 往 Si Lom → BTS Sala Daeng 往 National Stadium 到 Siam → 轉往 Khu Khot，2 站到 Phaya Thai。含散場估 60～90 分鐘。"
+          "MRT 沙南猜站（Sanam Chai，BL31）往席隆站（Si Lom，BL26）→ BTS 莎拉當站（Sala Daeng，S2）往國立體育館方向到暹羅站（Siam，CEN）→ 轉往 Khu Khot，2 站到披耶泰站（Phaya Thai，N2）。含散場估 60～90 分鐘。"
         ]
       ]
     },
@@ -1119,7 +1119,7 @@ window.TRAVEL={
           "id": "d6-8",
           "time": "13:15～13:45",
           "name": "前往 ARL、刷卡進站候車",
-          "detail": "找 ARL Phaya Thai A8／Airport Rail Link 指標；含拖行李、搭電梯與候車。搭 ARL，不是 BTS（不可刷兔子卡）。",
+          "detail": "找 ARL 披耶泰站（Phaya Thai，A8）／Airport Rail Link 指標；含拖行李、搭電梯與候車。搭 ARL，不是 BTS（不可刷兔子卡）。",
           "tip": "認明「Airport Rail Link」標示勿走進 BTS；ARL 支援 Visa／Mastercard 實體感應信用卡直接逼卡進出站（一人一張卡、走 EMV 閘門，45 銖，起站早排門邊易有座位；偶有海外卡不過可現金買代幣備用）。",
           "extra": [],
           "modes": [
@@ -1136,7 +1136,7 @@ window.TRAVEL={
           "id": "d6-9",
           "time": "13:45～14:15",
           "name": "機場快線直達 BKK",
-          "detail": "Phaya Thai A8 → Suvarnabhumi A1，7 站、不轉車；約 26～30 分鐘，實際發車依班次。",
+          "detail": "ARL 披耶泰站（Phaya Thai，A8）→ 素萬那普站（Suvarnabhumi，A1），7 站、不轉車；約 26～30 分鐘，實際發車依班次。",
           "extra": [],
           "modes": [
             "ARL"

@@ -1367,7 +1367,14 @@ h3 { font-size: 19px; line-height: 1.5; margin-bottom: 8px; }
 }
 #rail-map {width:min(96vw,1160px);max-height:95dvh;border:0;border-radius:16px;padding:16px;color:#173c48}
 #rail-map::backdrop {background:#102f40ad}
-#rail-map form {display:flex;align-items:center;justify-content:space-between;font-size:1.25rem}
-#rail-map button {padding:9px 18px}
-.rail-canvas {overflow:auto;max-height:66dvh;background:#f8faf8}
-.rail-canvas object {display:block;width:100%;min-width:920px}
+#rail-map form {display:flex;align-items:center;justify-content:space-between;font-size:1.15rem;margin-bottom:8px}
+#rail-map form button {padding:8px 16px;border-radius:9px;border:0;background:#edf3f5;color:#155f72;font-weight:700}
+.rail-toolbar {display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.rail-days {display:flex;gap:6px;flex-wrap:wrap}
+.rail-day-btn {height:34px;padding:0 11px;border:1px solid #c9dfe6;border-radius:999px;background:#fff;color:#496370;font-size:13px;font-weight:700;transition:background .15s ease,color .15s ease}
+.rail-day-btn.active {background:#155f72;border-color:#155f72;color:#fff}
+.rail-summary {margin:0 0 10px;padding:7px 11px;border-radius:8px;background:#f0f7f9;color:#1e4250;font-size:13px;line-height:1.5}
+.rail-zoom {display:flex;gap:6px}
+.rail-zoom button {min-width:40px;height:34px;padding:0 10px;border:1px solid #c9dfe6;border-radius:8px;background:#f0f7f9;color:#155f72;font-size:13px;font-weight:700}
+.rail-canvas {overflow:auto;max-height:66dvh;background:#f8faf8;border:1px solid #dae4e8;border-radius:10px;margin-bottom:10px}
+#rail-svg-host svg {display:block;width:960px;height:auto;transition:width .15s ease}
