@@ -1365,3 +1365,12 @@ h3 { font-size: 19px; line-height: 1.5; margin-bottom: 8px; }
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; }
 }
+.track,.map-stops {background:white;border-radius:16px;padding:16px;margin:12px 0}
+.track h3 {color:var(--line);margin:0 0 12px}
+.track div {display:flex;overflow:auto;gap:0}
+.track a {flex:none;border-top:5px solid var(--line);padding:0 12px 10px;color:inherit}
+.track a::before {content:'';display:block;width:12px;height:12px;border:3px solid var(--line);border-radius:100%;background:white;margin:0 auto 4px}
+.map-stops {list-style:none}
+.map-stops li {border-left:3px solid #297787;padding-left:12px}
+.map-stops a {display:block;padding:12px;color:#155f72}
+.actions [aria-current=date] {background:#155f72;color:white}

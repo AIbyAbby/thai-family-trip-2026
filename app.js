@@ -4,7 +4,7 @@ const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 }[c]));
 
-const CACHE_NAME = 'thai-travel-v2-20261202-01';
+const CACHE_NAME = 'thai-travel-v2-20261203-08';
 const CHECK_KEY = 'thai-trip-2026-v2-checks';
 const LEDGER_KEY = 'thai-trip-2026-v2-ledger';
 const RATE_KEY = 'thai-trip-2026-v2-rate';
@@ -340,7 +340,7 @@ function weatherWidgetHTML() {
 }
 
 function overview() {
-  return `<section class="hero"><p class="eyebrow">2026.12.05 — 12.10 · 六日旅行</p><h1>一起去泰國</h1><p class="route">曼谷與芭達雅六日行程</p></section>${weatherWidgetHTML()}<div class="day-grid">${T.days.map((d) => `<a class="day-tile" href="#${d.id}"><span class="eyebrow">${d.label} 星期${d.weekday} · DAY ${d.id.slice(1)}</span><h3>${esc(d.title)}</h3><p>${esc(d.route)}</p></a>`).join('')}</div><section class="subsection"><h2>出發與返台</h2><div class="panel">${flightHTML()}</div></section>`;
+  return `<section class="hero"><p class="eyebrow">2026.12.05 — 12.10 · 六日旅行</p><h1>一起去泰國</h1><p class="route">曼谷與芭達雅六日行程</p><a class="primary" href="#map-d1">開啟六日互動地圖</a></section>${weatherWidgetHTML()}<div class="day-grid">${T.days.map((d) => `<a class="day-tile" href="#${d.id}"><span class="eyebrow">${d.label} 星期${d.weekday} · DAY ${d.id.slice(1)}</span><h3>${esc(d.title)}</h3><p>${esc(d.route)}</p></a>`).join('')}</div><section class="subsection"><h2>出發與返台</h2><div class="panel">${flightHTML()}</div></section>`;
 }
 
 function info() {
@@ -643,7 +643,8 @@ function bindToolsEvents() {
 function render() {
   const hash = location.hash.slice(1);
   const day = T.days.find((d) => d.id === hash);
-  const view = day ? 'day' : ['info', 'todo', 'tools'].includes(hash) ? hash : 'overview';
+  const mapDay = T.days.find(d => 'map-' + d.id === hash);
+  const view = mapDay ? 'map' : day ? 'day' : ['info', 'todo', 'tools'].includes(hash) ? hash : 'overview';
   if (day) lastDay = day.id;
 
   $('#dates').innerHTML = T.days.map((d) => `<a href="#${d.id}" ${day?.id === d.id ? 'aria-current="page"' : ''}><strong>${d.label}</strong><small>星期${d.weekday}</small></a>`).join('');
@@ -663,13 +664,13 @@ function render() {
     if (a.dataset.view === view) a.setAttribute('aria-current', 'page');
   });
 
-  const mainHTML = day ? dayHTML(day) : view === 'info' ? info() : view === 'todo' ? todo() : view === 'tools' ? toolsView() : overview();
+  const mainHTML = mapDay ? tripMap(mapDay) : day ? dayHTML(day) + '<a class="primary" href="#map-' + day.id + '">查看當天地圖</a>' : view === 'info' ? info() : view === 'todo' ? todo() : view === 'tools' ? toolsView() : overview();
   $('#main').innerHTML = mainHTML;
 
   const selected = day || T.days.find((d) => d.id === lastDay);
   $('#rail').innerHTML = `<div class="panel"><p class="eyebrow">${day ? day.label + ' 住宿' : '住宿資訊'}</p>${hotel(selected.hotel)}</div><div class="panel"><h3>${esc(selected.alert[0])}</h3><p>${esc(selected.alert[1])}</p></div><div class="panel"><h3>旅途小工具</h3><div class="actions"><a class="secondary" href="#tools">換算與記帳</a><a class="secondary" href="#todo">行前待辦</a></div></div>`;
 
-  document.title = (day ? `${day.label} ${day.title}` : view === 'info' ? '航班與住宿' : view === 'todo' ? '行前待辦' : view === 'tools' ? '匯率換算與記帳' : '六日隨身手冊') + '｜一起去泰國';
+  document.title = (mapDay ? '六日互動地圖' : day ? `${day.label} ${day.title}` : view === 'info' ? '航班與住宿' : view === 'todo' ? '行前待辦' : view === 'tools' ? '匯率換算與記帳' : '六日隨身手冊') + '｜一起去泰國';
   window.scrollTo(0, 0);
   if (view === 'tools') bindToolsEvents();
 }
