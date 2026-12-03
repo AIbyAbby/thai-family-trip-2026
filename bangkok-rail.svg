@@ -35,7 +35,12 @@
 <a xlink:href="https://www.google.com/maps/search/?api=1&amp;query=Tha+Phra+station+Bangkok" target="_blank"><title>Tha Phra · Google Maps</title><circle cx="265" cy="695" r="16" fill="transparent"/><circle cx="265" cy="695" r="7" fill="#fff" stroke="#263c49" stroke-width="2"/><text x="245" y="723">Tha Phra</text></a>
 <a xlink:href="https://www.google.com/maps/search/?api=1&amp;query=Chatuchak+Weekend+Market+Bangkok" target="_blank"><title>恰圖恰市集 · Google Maps</title><circle cx="315" cy="228" r="16" fill="transparent"/><circle cx="315" cy="228" r="7" fill="#0875bf" stroke="#263c49" stroke-width="2"/><text x="327" y="233">恰圖恰市集</text></a>
 <a xlink:href="https://www.google.com/maps/search/?api=1&amp;query=Lay+Lao+Ari+Bangkok" target="_blank"><title>Lay Lao · Google Maps</title><circle cx="532" cy="342" r="16" fill="transparent"/><circle cx="532" cy="342" r="7" fill="#0875bf" stroke="#263c49" stroke-width="2"/><text x="544" y="347">Lay Lao</text></a>
-<a xlink:href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Tranz+Bangkok" target="_blank"><title>Hotel Tranz · Google Maps</title><circle cx="341" cy="377" r="16" fill="transparent"/><circle cx="341" cy="377" r="7" fill="#0875bf" stroke="#263c49" stroke-width="2"/><text x="353" y="382">Hotel Tranz</text></a>
+<a xlink:href="https://www.google.com/maps/dir/?api=1&amp;destination=Hotel+Tranz+Bangkok&amp;hl=zh-TW" target="_blank">
+<title>第三家飯店 · Hotel Tranz · Google Maps 導航</title>
+<path d="M458 370 L477 398" fill="none" stroke="#0875bf" stroke-width="2" stroke-dasharray="3 3"/>
+<rect x="277" y="347" width="188" height="29" rx="7" fill="#07598a"/>
+<text x="289" y="367" style="font-weight:bold;fill:white;stroke:none">第三家飯店 · Hotel Tranz</text>
+</a>
 <a xlink:href="https://www.google.com/maps/search/?api=1&amp;query=Banthat+Thong+Road+Bangkok" target="_blank"><title>朱拉美食街 · Google Maps</title><circle cx="298" cy="554" r="16" fill="transparent"/><circle cx="298" cy="554" r="7" fill="#0875bf" stroke="#263c49" stroke-width="2"/><text x="310" y="559">朱拉美食街</text></a>
 <a xlink:href="https://www.google.com/maps/search/?api=1&amp;query=Siam+Paragon+Bangkok" target="_blank"><title>Siam Paragon · Google Maps</title><circle cx="425" cy="554" r="16" fill="transparent"/><circle cx="425" cy="554" r="7" fill="#0875bf" stroke="#263c49" stroke-width="2"/><text x="437" y="559">Siam Paragon</text></a>
 <a xlink:href="https://www.google.com/maps/search/?api=1&amp;query=Erawan+Shrine+Bangkok" target="_blank"><title>四面佛 · Google Maps</title><circle cx="580" cy="462" r="16" fill="transparent"/><circle cx="580" cy="462" r="7" fill="#0875bf" stroke="#263c49" stroke-width="2"/><text x="592" y="467">四面佛</text></a>

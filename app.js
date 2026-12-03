@@ -4,7 +4,7 @@ const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 }[c]));
 
-const CACHE_NAME = 'thai-travel-v2-20261203-12';
+const CACHE_NAME = 'thai-travel-v2-20261203-13';
 const CHECK_KEY = 'thai-trip-2026-v2-checks';
 const LEDGER_KEY = 'thai-trip-2026-v2-ledger';
 const RATE_KEY = 'thai-trip-2026-v2-rate';
