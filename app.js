@@ -4,7 +4,7 @@ const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 }[c]));
 
-const CACHE_NAME = 'thai-travel-v2-20261203-21';
+const CACHE_NAME = 'thai-travel-v2-20261203-23';
 const CHECK_KEY = 'thai-trip-2026-v2-checks';
 const LEDGER_KEY = 'thai-trip-2026-v2-ledger';
 const RATE_KEY = 'thai-trip-2026-v2-rate';
@@ -207,7 +207,7 @@ function hotelTranzMassageSection() {
 }
 
 function siamDualRouteSection() {
-  return `<details class="food-section" open><summary>🔀 12/9 雙路線規劃（路線 1 無人機 vs 路線 2 好好逛商圈）</summary><div class="detail-body"><div class="table-scroll"><table class="route-compare"><thead><tr><th>時段</th><th>路線 1｜有無人機去看無人機</th><th>路線 2｜把暹羅商圈好好逛完</th></tr></thead><tbody><tr><td><strong>15:30～16:00</strong></td><td>奇隆站 → 四面佛／LV 展覽（擇一）</td><td>奇隆站 → 四面佛 → LV 展覽（須預約）</td></tr><tr><td><strong>16:00～17:00</strong></td><td>CentralWorld 吃晚午餐＋拍聖誕造景</td><td>CentralWorld 用餐、逛街、看象神／愛神</td></tr><tr><td><strong>17:00～17:45</strong></td><td>17:00 看飄雪 → <strong>17:40 前提早離開出發</strong></td><td>17:00 看聖誕飄雪點燈 → 走空橋往 Siam</td></tr><tr><td><strong>17:45～19:00</strong></td><td>BTS 轉 MRT 到 Sanam Chai → 那伽拉披隆公園河岸</td><td>Siam Paragon → Siam Center → Siam Discovery</td></tr><tr><td><strong>19:00～19:50</strong></td><td>免費正面河岸卡位＋賞河岸光雕</td><td>BACC 美術館（到 20:00）或 Siam Square 街區</td></tr><tr><td><strong>19:50～20:30</strong></td><td><strong>19:50 鄭王廟無人機燈光秀</strong></td><td>Siam 商圈晚餐＋拍各大百貨聖誕樹</td></tr><tr><td><strong>20:30 以後</strong></td><td>散場搭 MRT 轉 BTS 回飯店（估 60～90 分）</td><td>BTS Siam 往北 2 站直達 Phaya Thai 回飯店</td></tr></tbody></table></div><div class="plan-card"><div class="plan-head"><span class="plan-title">✨ 路線 1｜無人機免費正面觀賞動線</span><span class="pill-meta">17:40 分流出發</span></div><ul class="bullet-list"><li><strong>搭車</strong>：BTS Siam（往 Bang Wa 2 站）→ Sala Daeng 轉 MRT Si Lom（往 Lak Song 5 站）→ <strong>Sanam Chai 1 號出口</strong>。</li><li><strong>免費觀賞點（步行 8～10 分）</strong>：出 1 號口經<strong>暹羅博物館（Museum Siam）</strong>直走到<strong>那伽拉披隆公園（Nagaraphirom Park）</strong>／<strong>Tha Tien 碼頭</strong>河岸，免過河、正對鄭王廟無遮蔽。</li></ul><div class="food-links"><a href="https://www.google.com/maps/dir/?api=1&origin=Siam+BTS+Station+Bangkok&destination=Sanam+Chai+MRT+Station+Bangkok&travelmode=transit&hl=zh-TW" target="_blank" rel="noopener">① BTS Siam → Sanam Chai<span>搭車轉乘導航</span></a><a href="https://www.google.com/maps/dir/?api=1&origin=Sanam+Chai+MRT+Station+Exit+1+Bangkok&destination=Nagaraphirom+Park+Bangkok&travelmode=walking&hl=zh-TW" target="_blank" rel="noopener">② 1 號口 → 那伽拉披隆公園<span>步行 8～10 分·無遮蔽</span></a></div></div><div class="plan-card"><div class="plan-head"><span class="plan-title">🛍️ 路線 2｜留在暹羅商圈好好逛</span><span class="pill-meta">全程空橋不塞車</span></div><ul class="bullet-list"><li><strong>聖誕限定</strong>：CentralWorld 戶外廣場迪士尼／皮克斯聖誕燈海，<strong>每日 17:00～20:00 有限定人造飄雪</strong>；Siam Paragon／Center 亦有精品聖誕樹。</li><li><strong>回程超快</strong>：逛完直接從 BTS Siam 往 Khu Khot 搭 <strong>2 站</strong>即達 Phaya Thai，步行回 Hotel Tranz 整理隔天行李最輕鬆。</li></ul></div></div></details>`;
+  return `<details class="food-section" open><summary>🔀 12/9 雙路線規劃（路線 1 無人機 vs 路線 2 好好逛商圈）</summary><div class="detail-body"><div class="table-scroll"><table class="route-compare dual-route-table"><thead><tr><th>時段</th><th>路線 1｜有無人機去看無人機</th><th>路線 2｜把暹羅商圈好好逛完</th></tr></thead><tbody><tr><td><strong>15:30～16:00</strong></td><td data-label="✨ 路線 1（無人機）">奇隆站 → 四面佛／LV 展覽（擇一）</td><td data-label="🛍️ 路線 2（暹羅商圈）">奇隆站 → 四面佛 → LV 展覽（須預約）</td></tr><tr><td><strong>16:00～17:00</strong></td><td data-label="✨ 路線 1（無人機）">CentralWorld 吃晚午餐＋拍聖誕造景</td><td data-label="🛍️ 路線 2（暹羅商圈）">CentralWorld 用餐、逛街、看象神／愛神</td></tr><tr><td><strong>17:00～17:45</strong></td><td data-label="✨ 路線 1（無人機）">17:00 看飄雪 → <strong>17:40 前提早離開出發</strong></td><td data-label="🛍️ 路線 2（暹羅商圈）">17:00 看聖誕飄雪點燈 → 走空橋往 Siam</td></tr><tr><td><strong>17:45～19:00</strong></td><td data-label="✨ 路線 1（無人機）">BTS 轉 MRT 到 Sanam Chai → 那伽拉披隆公園河岸</td><td data-label="🛍️ 路線 2（暹羅商圈）">Siam Paragon → Siam Center → Siam Discovery</td></tr><tr><td><strong>19:00～19:50</strong></td><td data-label="✨ 路線 1（無人機）">免費正面河岸卡位＋賞河岸光雕</td><td data-label="🛍️ 路線 2（暹羅商圈）">BACC 美術館（到 20:00）或 Siam Square 街區</td></tr><tr><td><strong>19:50～20:30</strong></td><td data-label="✨ 路線 1（無人機）"><strong>19:50 鄭王廟無人機燈光秀</strong></td><td data-label="🛍️ 路線 2（暹羅商圈）">Siam 商圈晚餐＋拍各大百貨聖誕樹</td></tr><tr><td><strong>20:30 以後</strong></td><td data-label="✨ 路線 1（無人機）">散場搭 MRT 轉 BTS 回飯店（估 60～90 分）</td><td data-label="🛍️ 路線 2（暹羅商圈）">BTS Siam 往北 2 站直達 Phaya Thai 回飯店</td></tr></tbody></table></div><div class="plan-card"><div class="plan-head"><span class="plan-title">✨ 路線 1｜無人機免費正面觀賞動線</span><span class="pill-meta">17:40 分流出發</span></div><ul class="bullet-list"><li><strong>搭車</strong>：BTS Siam（往 Bang Wa 2 站）→ Sala Daeng 轉 MRT Si Lom（往 Lak Song 5 站）→ <strong>Sanam Chai 1 號出口</strong>。</li><li><strong>免費觀賞點（步行 8～10 分）</strong>：出 1 號口經<strong>暹羅博物館（Museum Siam）</strong>直走到<strong>那伽拉披隆公園（Nagaraphirom Park）</strong>／<strong>Tha Tien 碼頭</strong>河岸，免過河、正對鄭王廟無遮蔽。</li></ul><div class="food-links"><a href="https://www.google.com/maps/dir/?api=1&origin=Siam+BTS+Station+Bangkok&destination=Sanam+Chai+MRT+Station+Bangkok&travelmode=transit&hl=zh-TW" target="_blank" rel="noopener">① BTS Siam → Sanam Chai<span>搭車轉乘導航</span></a><a href="https://www.google.com/maps/dir/?api=1&origin=Sanam+Chai+MRT+Station+Exit+1+Bangkok&destination=Nagaraphirom+Park+Bangkok&travelmode=walking&hl=zh-TW" target="_blank" rel="noopener">② 1 號口 → 那伽拉披隆公園<span>步行 8～10 分·無遮蔽</span></a></div></div><div class="plan-card"><div class="plan-head"><span class="plan-title">🛍️ 路線 2｜留在暹羅商圈好好逛</span><span class="pill-meta">全程空橋不塞車</span></div><ul class="bullet-list"><li><strong>聖誕限定</strong>：CentralWorld 戶外廣場迪士尼／皮克斯聖誕燈海，<strong>每日 17:00～20:00 有限定人造飄雪</strong>；Siam Paragon／Center 亦有精品聖誕樹。</li><li><strong>回程超快</strong>：逛完直接從 BTS Siam 往 Khu Khot 搭 <strong>2 站</strong>即達 Phaya Thai，步行回 Hotel Tranz 整理隔天行李最輕鬆。</li></ul></div></div></details>`;
 }
 
 function siamMapAndSpotsSection() {
@@ -275,11 +275,11 @@ function dayPagerHTML(d) {
   const next = idx < T.days.length - 1 ? T.days[idx + 1] : null;
   return `<nav class="day-pager" aria-label="切換前後一天">${
     prev
-      ? `<a href="#${prev.id}"><small>← 前一天</small><strong>${prev.label} ${esc(prev.title)}</strong></a>`
+      ? `<a href="#${prev.id}"><small>← 前一天 · ${prev.label}</small><strong>${esc(prev.title)}</strong></a>`
       : `<a href="#overview"><small>← 返回</small><strong>六日行程總覽</strong></a>`
   }${
     next
-      ? `<a class="next" href="#${next.id}"><small>下一天 →</small><strong>${next.label} ${esc(next.title)}</strong></a>`
+      ? `<a class="next" href="#${next.id}"><small>${next.label} · 下一天 →</small><strong>${esc(next.title)}</strong></a>`
       : `<a class="next" href="#tools"><small>前往工具 →</small><strong>匯率換算與記帳</strong></a>`
   }</nav>`;
 }
@@ -390,7 +390,7 @@ function weatherWidgetHTML() {
 function overview() {
   const pdfFold = fold(
     '📄 曼谷・芭達雅六日家庭之旅 PDF（2 頁精華版）',
-    '<p>2 頁精裝版（801 KB），含三間飯店早餐樓層、重點行程、12/9 雙方案與關鍵預約總覽，適合離線隨身看或雙面列印 1 張。</p><div class="actions"><a class="primary" href="family-itinerary-2026.pdf?v=20261203-21" target="_blank" rel="noopener">📄 開啟 PDF 檢視</a><a class="secondary" href="family-itinerary-2026.pdf?v=20261203-21" download="曼谷芭達雅六日家庭之旅.pdf">⬇️ 下載 PDF</a></div>'
+    '<p>2 頁精裝版（801 KB），含三間飯店早餐樓層、重點行程、12/9 雙方案與關鍵預約總覽，適合離線隨身看或雙面列印 1 張。</p><div class="actions"><a class="primary" href="family-itinerary-2026.pdf?v=20261203-23" target="_blank" rel="noopener">📄 開啟 PDF 檢視</a><a class="secondary" href="family-itinerary-2026.pdf?v=20261203-23" download="曼谷芭達雅六日家庭之旅.pdf">⬇️ 下載 PDF</a></div>'
   );
   return `<section class="hero"><p class="eyebrow">2026.12.05 — 12.10 · 六日旅行</p><h1>一起去泰國</h1><p class="route">曼谷與芭達雅六日行程</p>${railMapButton}</section>${weatherWidgetHTML()}<div class="day-grid">${T.days.map((d) => `<a class="day-tile" href="#${d.id}"><span class="eyebrow">${d.label} 星期${d.weekday} · DAY ${d.id.slice(1)}</span><h3>${esc(d.title)}</h3><p>${esc(d.route)}</p></a>`).join('')}</div><section class="subsection"><h2>出發與返台</h2><div class="panel">${flightHTML()}</div></section><section class="subsection">${pdfFold}</section>`;
 }
@@ -457,7 +457,7 @@ function toolsView() {
     <h3>家庭旅遊記帳本</h3>
     <div class="ledger-summary">
       <div class="sum-card">
-        <small>累計總花費（折合台幣）</small>
+        <small>累計總花費（台幣）</small>
         <strong id="sum-twd">NT$ ${sumTWD.toLocaleString()}</strong>
         <div class="sub">家庭全體總支出</div>
       </div>
@@ -722,8 +722,8 @@ function render() {
   const selected = day || T.days.find((d) => d.id === lastDay);
   $('#rail').innerHTML = `<div class="panel"><p class="eyebrow">${day ? day.label + ' 住宿' : '住宿資訊'}</p>${hotel(selected.hotel)}</div><div class="panel"><h3>${esc(selected.alert[0])}</h3><p>${esc(selected.alert[1])}</p></div><div class="panel"><h3>旅途小工具</h3><div class="actions"><a class="secondary" href="#tools">換算與記帳</a><a class="secondary" href="#todo">行前待辦</a></div></div>`;
 
-  document.title = (day ? `${day.label} ${day.title}` : view === 'info' ? '航班與住宿' : view === 'todo' ? '行前待辦' : view === 'tools' ? '匯率換算與記帳' : '六日隨身手冊') + '｜一起去泰國';
-  window.scrollTo(0, 0);
+  document.title = (day ? `${day.label} ${day.title}` : view === 'info' ? '航班與住宿' : view === 'todo' ? '行前待辦' : view === 'tools' ? '匯率換算與記帳' : '曼谷・芭達雅六日之旅') + '｜一起去泰國';
+  window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
   if (view === 'tools') bindToolsEvents();
 }
 

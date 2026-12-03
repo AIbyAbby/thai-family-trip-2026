@@ -1304,17 +1304,58 @@ h3 { font-size: 19px; line-height: 1.5; margin-bottom: 8px; }
   .route-compare { font-size: 12px; }
   .route-compare th, .route-compare td { padding: 7px 6px; line-height: 1.45; }
   .route-compare th:first-child, .route-compare td:first-child { white-space: nowrap; width: 1%; }
+  .table-scroll .dual-route-table { min-width: 0; border: 0; background: transparent; display: block; }
+  .dual-route-table thead { display: none; }
+  .dual-route-table tbody { display: grid; gap: 8px; }
+  .dual-route-table tr {
+    display: block;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  .dual-route-table td {
+    display: block;
+    width: auto !important;
+    white-space: normal !important;
+    padding: 8px 10px;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .dual-route-table td:first-child {
+    background: var(--soft);
+    color: var(--accent);
+    font-size: 12.5px;
+    padding: 6px 10px;
+  }
+  .dual-route-table td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 11.5px;
+    font-weight: 750;
+    color: var(--accent);
+    margin-bottom: 2px;
+  }
+  .dual-route-table td:last-child { border-bottom: 0; }
   .plan-card { padding: 11px 12px; }
   .driver-th { font-size: 20px; }
   .spicy-th { font-size: 19px; }
-  .w-tab, .w-refresh { min-height: 34px; }
-  .food-links a { min-height: 52px; }
+  .w-tab, .w-refresh { min-height: 36px; }
+  .chip-btn, .btn-mini, .link-btn { min-height: 36px; display: inline-flex; align-items: center; justify-content: center; }
+  .filter-chip { min-height: 36px; padding: 6px 12px; display: inline-flex; align-items: center; }
+  .food-section { margin: 0 10px 14px; }
+  .food-section .detail-body { padding: 10px 10px 12px; }
+  .food-links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+  .food-links a { min-height: 52px; padding: 9px 10px; font-size: 13.5px; line-height: 1.35; overflow-wrap: anywhere; }
+  .day-pager { gap: 8px; }
+  .day-pager a { padding: 10px 11px; }
+  .day-pager strong { font-size: 13.5px; line-height: 1.4; text-wrap: balance; }
   .top { height: 60px; padding: 0 16px; gap: 8px; }
   .brand { font-size: 18px; gap: 7px; }
   .brand-icon { width: 29px; height: 29px; line-height: 29px; font-size: 17px; }
   .trip-dates { display: none; }
   .connect { font-size: 12px; }
-  .layout { display: block; padding: 0 16px 100px; }
+  .layout { display: block; padding: 0 16px calc(136px + env(safe-area-inset-bottom)); }
   .sidebar {
     position: sticky;
     top: 0;
