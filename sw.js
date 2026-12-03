@@ -1,4 +1,4 @@
-const CACHE = 'thai-travel-v2-20261203-20';
+const CACHE = 'thai-travel-v2-20261203-21';
 const ASSETS = [
   './',
   './index.html',
@@ -7,6 +7,7 @@ const ASSETS = [
   './app.js',
   './trip-map.js',
   './bangkok-rail.svg',
+  './family-itinerary-2026.pdf',
   './manifest.webmanifest',
   './icon.svg',
   './icon-180.png',

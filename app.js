@@ -4,7 +4,7 @@ const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 }[c]));
 
-const CACHE_NAME = 'thai-travel-v2-20261203-20';
+const CACHE_NAME = 'thai-travel-v2-20261203-21';
 const CHECK_KEY = 'thai-trip-2026-v2-checks';
 const LEDGER_KEY = 'thai-trip-2026-v2-ledger';
 const RATE_KEY = 'thai-trip-2026-v2-rate';
@@ -388,7 +388,11 @@ function weatherWidgetHTML() {
 }
 
 function overview() {
-  return `<section class="hero"><p class="eyebrow">2026.12.05 — 12.10 · 六日旅行</p><h1>一起去泰國</h1><p class="route">曼谷與芭達雅六日行程</p>${railMapButton}</section>${weatherWidgetHTML()}<div class="day-grid">${T.days.map((d) => `<a class="day-tile" href="#${d.id}"><span class="eyebrow">${d.label} 星期${d.weekday} · DAY ${d.id.slice(1)}</span><h3>${esc(d.title)}</h3><p>${esc(d.route)}</p></a>`).join('')}</div><section class="subsection"><h2>出發與返台</h2><div class="panel">${flightHTML()}</div></section>`;
+  const pdfFold = fold(
+    '📄 曼谷・芭達雅六日家庭之旅 PDF（2 頁精華版）',
+    '<p>2 頁精裝版（801 KB），含三間飯店早餐樓層、重點行程、12/9 雙方案與關鍵預約總覽，適合離線隨身看或雙面列印 1 張。</p><div class="actions"><a class="primary" href="family-itinerary-2026.pdf?v=20261203-21" target="_blank" rel="noopener">📄 開啟 PDF 檢視</a><a class="secondary" href="family-itinerary-2026.pdf?v=20261203-21" download="曼谷芭達雅六日家庭之旅.pdf">⬇️ 下載 PDF</a></div>'
+  );
+  return `<section class="hero"><p class="eyebrow">2026.12.05 — 12.10 · 六日旅行</p><h1>一起去泰國</h1><p class="route">曼谷與芭達雅六日行程</p>${railMapButton}</section>${weatherWidgetHTML()}<div class="day-grid">${T.days.map((d) => `<a class="day-tile" href="#${d.id}"><span class="eyebrow">${d.label} 星期${d.weekday} · DAY ${d.id.slice(1)}</span><h3>${esc(d.title)}</h3><p>${esc(d.route)}</p></a>`).join('')}</div><section class="subsection"><h2>出發與返台</h2><div class="panel">${flightHTML()}</div></section><section class="subsection">${pdfFold}</section>`;
 }
 
 function info() {
