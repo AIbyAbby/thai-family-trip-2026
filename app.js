@@ -4,7 +4,7 @@ const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 }[c]));
 
-const CACHE_NAME = 'thai-travel-v2-20261203-23';
+const CACHE_NAME = 'thai-travel-v2-20261203-24';
 const CHECK_KEY = 'thai-trip-2026-v2-checks';
 const LEDGER_KEY = 'thai-trip-2026-v2-ledger';
 const RATE_KEY = 'thai-trip-2026-v2-rate';
@@ -276,7 +276,7 @@ function dayPagerHTML(d) {
   return `<nav class="day-pager" aria-label="切換前後一天">${
     prev
       ? `<a href="#${prev.id}"><small>← 前一天 · ${prev.label}</small><strong>${esc(prev.title)}</strong></a>`
-      : `<a href="#overview"><small>← 返回</small><strong>六日行程總覽</strong></a>`
+      : `<a class="home-fallback" href="#overview"><small>← 返回</small><strong>六日行程總覽</strong></a>`
   }${
     next
       ? `<a class="next" href="#${next.id}"><small>${next.label} · 下一天 →</small><strong>${esc(next.title)}</strong></a>`
@@ -390,7 +390,7 @@ function weatherWidgetHTML() {
 function overview() {
   const pdfFold = fold(
     '📄 曼谷・芭達雅六日家庭之旅 PDF（2 頁精華版）',
-    '<p>2 頁精裝版（801 KB），含三間飯店早餐樓層、重點行程、12/9 雙方案與關鍵預約總覽，適合離線隨身看或雙面列印 1 張。</p><div class="actions"><a class="primary" href="family-itinerary-2026.pdf?v=20261203-23" target="_blank" rel="noopener">📄 開啟 PDF 檢視</a><a class="secondary" href="family-itinerary-2026.pdf?v=20261203-23" download="曼谷芭達雅六日家庭之旅.pdf">⬇️ 下載 PDF</a></div>'
+    '<p>2 頁精裝版（801 KB），含三間飯店早餐樓層、重點行程、12/9 雙方案與關鍵預約總覽，適合離線隨身看或雙面列印 1 張。</p><div class="actions"><a class="primary" href="family-itinerary-2026.pdf?v=20261203-24" target="_blank" rel="noopener">📄 開啟 PDF 檢視</a><a class="secondary" href="family-itinerary-2026.pdf?v=20261203-24" download="曼谷芭達雅六日家庭之旅.pdf">⬇️ 下載 PDF</a></div>'
   );
   return `<section class="hero"><p class="eyebrow">2026.12.05 — 12.10 · 六日旅行</p><h1>一起去泰國</h1><p class="route">曼谷與芭達雅六日行程</p>${railMapButton}</section>${weatherWidgetHTML()}<div class="day-grid">${T.days.map((d) => `<a class="day-tile" href="#${d.id}"><span class="eyebrow">${d.label} 星期${d.weekday} · DAY ${d.id.slice(1)}</span><h3>${esc(d.title)}</h3><p>${esc(d.route)}</p></a>`).join('')}</div><section class="subsection"><h2>出發與返台</h2><div class="panel">${flightHTML()}</div></section><section class="subsection">${pdfFold}</section>`;
 }
@@ -716,7 +716,10 @@ function render() {
     if (a.dataset.view === view) a.setAttribute('aria-current', 'page');
   });
 
-  const mainHTML = day ? dayHTML(day).replace('</section>', railMapButton + '</section>') : view === 'info' ? info() : view === 'todo' ? todo() : view === 'tools' ? toolsView() : overview();
+  const backHomeHTML = view !== 'overview'
+    ? '<div class="mobile-back-home"><a class="back-home-btn" href="#overview"><span aria-hidden="true">⌂</span> 返回首頁（總覽）</a></div>'
+    : '';
+  const mainHTML = (day ? dayHTML(day).replace('</section>', railMapButton + '</section>') : view === 'info' ? info() : view === 'todo' ? todo() : view === 'tools' ? toolsView() : overview()) + backHomeHTML;
   $('#main').innerHTML = mainHTML;
 
   const selected = day || T.days.find((d) => d.id === lastDay);

@@ -385,6 +385,7 @@ h3 { font-size: 19px; line-height: 1.5; margin-bottom: 8px; }
 .day-pager a.next { text-align: right; }
 .day-pager small { font-size: 12px; color: var(--muted); }
 .day-pager strong { font-size: 14px; color: var(--accent); margin-top: 2px; }
+.mobile-back-home { display: none; }
 
 /* 待辦勾選 */
 .check {
@@ -1349,7 +1350,27 @@ h3 { font-size: 19px; line-height: 1.5; margin-bottom: 8px; }
   .food-links a { min-height: 52px; padding: 9px 10px; font-size: 13.5px; line-height: 1.35; overflow-wrap: anywhere; }
   .day-pager { gap: 8px; }
   .day-pager a { padding: 10px 11px; }
+  .day-pager a.home-fallback { display: none; }
   .day-pager strong { font-size: 13.5px; line-height: 1.4; text-wrap: balance; }
+  .mobile-back-home { display: block; margin: 16px 0 4px; }
+  .back-home-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 16px;
+    border-radius: 12px;
+    background: var(--soft);
+    border: 1.5px solid #b5d6e1;
+    color: var(--accent);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 750;
+    transition: background .15s ease, border-color .15s ease;
+  }
+  .back-home-btn:active { background: #d6eaf0; border-color: var(--accent); }
   .top { height: 60px; padding: 0 16px; gap: 8px; }
   .brand { font-size: 18px; gap: 7px; }
   .brand-icon { width: 29px; height: 29px; line-height: 29px; font-size: 17px; }
