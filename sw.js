@@ -1,4 +1,4 @@
-const CACHE = 'thai-travel-v2-20261203-17';
+const CACHE = 'thai-travel-v2-20261203-18';
 const ASSETS = [
   './',
   './index.html',
