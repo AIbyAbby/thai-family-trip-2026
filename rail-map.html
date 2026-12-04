@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=5,user-scalable=yes,viewport-fit=cover">
+  <meta name="theme-color" content="#155f72">
+  <title>曼谷捷運圖｜一起去泰國</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <style>
+    :root {
+      --ink: #233d48;
+      --muted: #5d737e;
+      --accent: #155f72;
+      --accent-dark: #0d4c5d;
+      --soft: #e8f2f5;
+      --line: #dae4e8;
+      font-family: system-ui, -apple-system, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      background: #f4f7f8;
+      color: var(--ink);
+    }
+    .bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 14px;
+      background: #fff;
+      border-bottom: 1px solid var(--line);
+    }
+    .bar h1 {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--ink);
+      text-align: center;
+      flex: 1;
+      white-space: nowrap;
+    }
+    .bar-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      min-height: 38px;
+      padding: 6px 12px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 700;
+      white-space: nowrap;
+      background: var(--soft);
+      color: var(--accent);
+      border: 1px solid #c5dfe9;
+    }
+    .bar-btn.home {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .hint {
+      margin: 0;
+      padding: 8px 14px;
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--accent-dark);
+      background: #eef7fa;
+      border-bottom: 1px solid #d4e6ed;
+      text-align: center;
+    }
+    .stage {
+      flex: 1;
+      padding: 8px;
+      background: #f8faf8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #map-host {
+      width: 100%;
+      max-width: 1200px;
+    }
+    #map-host svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #f8faf8;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+    }
+    .loading {
+      padding: 40px 16px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .foot-actions {
+      padding: 14px 16px calc(22px + env(safe-area-inset-bottom));
+      background: #fff;
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 640px;
+      width: 100%;
+      margin: 0 auto;
+    }
+    .foot-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      min-height: 48px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 750;
+      border: 1.5px solid #b5d6e1;
+      background: var(--soft);
+      color: var(--accent);
+    }
+    .foot-btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .foot-btn:active { opacity: .88; }
+    .foot-wrap {
+      background: #fff;
+      border-top: 1px solid var(--line);
+    }
+    .foot-wrap .foot-actions { border-top: 0; }
+  </style>
+</head>
+<body>
+  <header class="bar">
+    <a class="bar-btn" id="top-back" href="index.html#overview">← 返回</a>
+    <h1>🗺️ 曼谷捷運圖</h1>
+    <a class="bar-btn home" href="index.html#overview">⌂ 首頁</a>
+  </header>
+  <p class="hint">📍 兩指可直接自由放大縮小，點任何站名、碼頭或景點即可開啟 Google 導航</p>
+  <main class="stage">
+    <div id="map-host"><div class="loading">正在載入曼谷捷運圖…</div></div>
+  </main>
+  <footer class="foot-wrap">
+    <div class="foot-actions">
+      <a class="foot-btn" id="bottom-back" href="index.html#overview" hidden>← 返回原本行程</a>
+      <a class="foot-btn primary" href="index.html#overview"><span aria-hidden="true">⌂</span> 返回首頁（總覽）</a>
+    </div>
+  </footer>
+  <script>
+    const RAIL_VER = '20261203-25';
+    const params = new URLSearchParams(location.search);
+    const from = (params.get('from') || '').replace(/[^a-z0-9_-]/gi, '');
+    const dayLabels = {
+      d1: 'DAY 1（12/5）',
+      d2: 'DAY 2（12/6）',
+      d3: 'DAY 3（12/7）',
+      d4: 'DAY 4（12/8）',
+      d5: 'DAY 5（12/9）',
+      d6: 'DAY 6（12/10）',
+      info: '航班與住宿',
+      todo: '行前待辦',
+      tools: '換算與記帳'
+    };
+
+    if (from && dayLabels[from]) {
+      const target = 'index.html#' + from;
+      const topBack = document.getElementById('top-back');
+      const bottomBack = document.getElementById('bottom-back');
+      if (topBack) {
+        topBack.href = target;
+        topBack.textContent = '← 返回 ' + (from.startsWith('d') ? 'DAY ' + from.slice(1) : dayLabels[from]);
+      }
+      if (bottomBack) {
+        bottomBack.href = target;
+        bottomBack.textContent = '← 返回 ' + dayLabels[from];
+        bottomBack.hidden = false;
+      }
+    }
+
+    fetch('bangkok-rail.svg?v=' + RAIL_VER)
+      .then((res) => {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.text();
+      })
+      .then((svgText) => {
+        document.getElementById('map-host').innerHTML = svgText;
+      })
+      .catch(() => {
+        document.getElementById('map-host').innerHTML =
+          '<div class="loading">捷運圖載入失敗，<a href="bangkok-rail.svg?v=' + RAIL_VER + '">點此開啟原始圖片</a>。</div>';
+      });
+  </script>
+</body>
+</html>
